@@ -38,7 +38,7 @@ def build(R):
         ("X₂ – Environmental deprivation", "Population without basic drinking water (6.1.1) or safely managed sanitation (6.2.1); polluting cooking fuels (7.1.2); ambient PM2.5",
          f"First principal component ({ve[BLOCK_LABEL['X2']] * 100:.1f}% of variance)", "WHO/UNICEF JMP; WHO Household Energy Database; GBD"),
         ("M₁ – Poverty", "Extreme poverty headcount ($3.00 a day, 2021 PPP)", "Percentage", "World Bank PIP"),
-        ("M₂ – Health-system pressure", "CMNN DALYs per physician, nurse and midwife", "Natural logarithm", "IHME GBD; WHO NHWA"),
+        ("M₂ – Health-system capacity", "Physicians, nurses and midwives per 10,000 population (3.c.1)", "Natural logarithm", "WHO NHWA; WDI"),
         ("Z – Institutional capacity and development", "Government effectiveness, political stability, control of corruption; GDP per capita (PPP); health expenditure per capita; urban share; female mean years of schooling",
          f"Governance = first principal component ({ve[BLOCK_LABEL['GOV']] * 100:.1f}%); money values logged", "WGI; WDI; WHO GHED; UN WPP; UNDP HDR"),
         ("C-A – Gender normative regime", "SIGI 2023; women's participation in own health-care decisions; SDG 5.6.1; child marriage (5.3.1)",

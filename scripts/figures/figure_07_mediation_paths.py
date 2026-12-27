@@ -23,7 +23,7 @@ def fig6_paths(M, path):
     t = M["base"].set_index("Effect")
     fig, ax = plt.subplots(figsize=(W2, W2 * 0.46)); ax.set_xlim(0, 100); ax.set_ylim(0, 46); ax.axis("off")
     nodes = {"X1": (4, 30, "X₁ Climate\nvulnerability"), "X2": (4, 6, "X₂ Environmental\ndeprivation"),
-             "M1": (40, 30, "M₁ Poverty"), "M2": (40, 6, "M₂ Health-system\npressure"), "Y": (78, 18, "SDG3-PI")}
+             "M1": (40, 30, "M₁ Poverty"), "M2": (40, 6, "M₂ Health-system\ncapacity"), "Y": (78, 18, "SDG3-PI")}
     bw, bh = 18, 9
     for k, (x, y, s) in nodes.items():
         ax.add_patch(FancyBboxPatch((x, y), bw, bh, boxstyle="round,pad=0,rounding_size=1.2",
@@ -63,16 +63,16 @@ def fig6_paths(M, path):
         ax.add_patch(FancyArrowPatch((xe, yr), (xe, yb_end), arrowstyle="-|>,head_length=0.5,head_width=0.25",
                                      mutation_scale=9, color=colr, lw=lw, shrinkA=0, shrinkB=1))
         nm = {"c1": "c\u2032\u2081", "c2": "c\u2032\u2082"}[key]
-        ax.text(50, lab_y, f"{nm} = {r['Estimate']:.2f}{'*' if sig else ''}  [{r['CI low']:.2f}, {r['CI high']:.2f}]  (direct)",
+        ax.text(50, lab_y, f"{nm} = {r['Estimate']:.2f}{'*' if sig else ''}  [{r['CI low']:.2f}, {r['CI high']:.2f}]  (direct association)",
                 ha="center", va="center", fontsize=6.2, color=colr if sig else "#555",
                 bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none"))
     direct("c1", nodes["X1"][0] + bw / 2, nodes["X1"][1] + bh, 43.0, nodes["Y"][1] + bh, 43.0)
     direct("c2", nodes["X2"][0] + bw / 2, nodes["X2"][1], 2.2, nodes["Y"][1], 2.2)
-    ie1, ie2 = t.loc["IE₁ livelihood pathway"], t.loc["IE₂ burden pathway"]
-    tot = t.loc["X₂ total effect"]
+    ie1, ie2 = t.loc["IE₁ livelihood pathway"], t.loc["IE₂ capacity pathway"]
+    tot = t.loc["X₂ total association"]
     ax.text(61.5, 41.8, f"IE₁ livelihood = {ie1['Estimate']:.3f} [{ie1['CI low']:.3f}, {ie1['CI high']:.3f}]\n"
-            f"IE₂ burden = {ie2['Estimate']:.3f} [{ie2['CI low']:.3f}, {ie2['CI high']:.3f}]\n"
-            f"X₂ total effect = {tot['Estimate']:.3f} [{tot['CI low']:.3f}, {tot['CI high']:.3f}]",
+            f"IE₂ capacity = {ie2['Estimate']:.3f} [{ie2['CI low']:.3f}, {ie2['CI high']:.3f}]\n"
+            f"X₂ total association = {tot['Estimate']:.3f} [{tot['CI low']:.3f}, {tot['CI high']:.3f}]",
             ha="left", va="top", fontsize=6.3, linespacing=1.4)
     _save(fig, path)
 

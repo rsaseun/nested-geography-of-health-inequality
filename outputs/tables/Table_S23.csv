@@ -1,0 +1,10 @@
+﻿Diagnostic,Value
+Maximum VIF,6.23 (lnGDP)
+Breusch–Pagan p,0.635
+Ramsey RESET p,0.058
+Jarque–Bera p,0.365
+Moran's I of residuals (p),0.075 (0.123)
+LM lag p / robust LM lag p,0.975 / 0.496
+LM error p / robust LM error p,0.393 / 0.275
+AIC: OLS / spatial lag / spatial error,66.8 / 68.8 / 65.8
+Influential countries (Cook's D > 4/n),"Cabo Verde, Liberia, Seychelles, São Tomé and Príncipe, Burkina Faso, Mauritius"

@@ -1,0 +1,17 @@
+﻿Indicator,WDI series,Countries with workbook value,Countries with API series,Matched to an API year,"Matched year, median (range)",Matched year before 2015,Workbook value = latest API year,Unmatched
+Skilled birth attendance (%),SH.STA.BRTC.ZS,48,48,36,2019 (2010–2021),4,35,12
+Stunting (%),SH.STA.STNT.ZS,48,47,22,2021 (2010–2023),2,18,26
+"FP demand satisfied, modern (%)",SH.FPL.SATM.ZS,47,37,19,2020 (2015–2024),0,15,28
+"Poverty, $3.00 a day (%)",SI.POV.DDAY,47,46,46,2020 (2011–2024),2,46,1
+"Child marriage, by 18 (%)",SP.M18.2024.FE.ZS,43,45,38,2015 (2006–2024),16,21,5
+"Physicians per 10,000",SH.MED.PHYS.ZS,48,48,35,2022 (2006–2023),4,17,13
+"Nurses and midwives per 10,000",SH.MED.NUMW.P3,48,48,27,2022 (2008–2023),3,16,21
+Maternal mortality ratio,SH.STA.MMRT,48,48,43,2023 (2016–2023),0,40,5
+Under-5 mortality,SH.DYN.MORT,48,48,48,2024 (2024–2024),0,48,0
+Neonatal mortality,SH.DYN.NMRT,48,48,48,2024 (2024–2024),0,48,0
+DTP3 coverage,SH.IMM.IDPT,48,48,41,2024 (2018–2024),0,33,7
+Adolescent birth rate,SP.ADO.TFRT,48,48,32,2023 (2015–2024),0,12,16
+Out-of-pocket share,SH.XPD.OOPC.CH.ZS,48,48,48,2023 (2023–2023),0,48,0
+At least basic drinking water,SH.H2O.BASW.ZS,48,48,47,2024 (2016–2024),0,47,1
+Safely managed sanitation,SH.STA.SMSS.ZS,47,29,10,2024 (2022–2024),0,8,37
+Clean cooking fuels,EG.CFT.ACCS.ZS,48,48,42,2023 (2015–2024),0,20,6

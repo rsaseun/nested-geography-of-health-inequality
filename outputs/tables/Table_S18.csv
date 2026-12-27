@@ -1,0 +1,16 @@
+﻿Variable,Moran's I,E[I],z (permutation),"p (9,999 permutations)"
+SDG3-PI,0.236,−0.021,3.10,0.003
+Maternal health,0.210,−0.021,2.82,0.007
+Child health,0.149,−0.021,2.11,0.026
+Communicable disease,0.155,−0.021,2.15,0.026
+UHC,0.492,−0.021,6.20,< 0.001
+X₁ climate vulnerability (ND-GAIN),0.156,−0.021,2.11,0.027
+X₂ environmental deprivation,0.281,−0.021,3.71,0.002
+M₁ poverty,0.279,−0.021,3.61,< 0.001
+M₂ health-system capacity,0.187,−0.021,2.61,0.010
+Temperature anomaly (°C),0.720,−0.021,9.04,< 0.001
+Tree-cover loss 2000–2025 (%),0.313,−0.021,4.15,< 0.001
+C-A restrictive gender norms,0.379,−0.021,4.92,< 0.001
+C-B social cohesion,0.313,−0.021,4.06,< 0.001
+C-C health-cultural orientation,0.120,−0.021,1.69,0.057
+C-D cultural-ecological practice,0.216,−0.021,3.13,0.008

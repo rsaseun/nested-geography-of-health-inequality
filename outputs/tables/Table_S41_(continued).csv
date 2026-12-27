@@ -1,0 +1,57 @@
+﻿Code,Unit,Lower bound,Upper bound,Max missing,Custodian,Reference period
+MMR,"per 100,000 live births",0.0,3000.0,10,WHO/UNICEF/UNFPA/World Bank/UN DESA (MMEIG),2023 (2025 release)
+SBA,%,0.0,100.0,0,"UNICEF/WHO joint database (DHS, MICS)",survey year varies (see Table S35)
+ABR,"per 1,000 women 15-19",0.0,300.0,10,UN DESA World Population Prospects,2023-2024 estimates
+FP,%,0.0,100.0,10,"UN DESA / UNFPA (DHS, MICS)",survey year varies (see Table S35)
+U5MR,"per 1,000 live births",0.0,400.0,10,UN IGME,2024 (2025 report)
+NMR,"per 1,000 live births",0.0,100.0,10,UN IGME,2024 (2025 report)
+DTP3,%,0.0,100.0,0,WHO/UNICEF WUENIC,2024 (2025 revision)
+STUNT,%,0.0,100.0,0,UNICEF/WHO/World Bank JME,survey year varies (see Table S35)
+HIV,"per 1,000 uninfected",0.0,50.0,10,UNAIDS,2023-2024 estimates
+TB,"per 100,000",0.0,2000.0,10,WHO Global TB Report,2023
+MAL_INC,"per 1,000 at risk",0.0,1000.0,10,WHO World Malaria Report 2024,2023
+MAL_MORT,"per 100,000",0.0,500.0,10,WHO World Malaria Report 2024,2023
+SCI,index 0-100,0.0,100.0,10,WHO/World Bank UHC monitoring,2021
+OOP,%,0.0,100.0,2,WHO Global Health Expenditure Database,2021-2022
+WATER_B,%,0.0,100.0,0,WHO/UNICEF JMP,2022
+SAN_SM,%,0.0,100.0,10,WHO/UNICEF JMP,2022
+CLEANFUEL,%,0.0,100.0,0,WHO Household Energy Database / Tracking SDG 7,2022
+PM25,µg/m³,0.0,200.0,10,WHO / GBD via WDI,2019-2020
+TREELOSS,%,0.0,100.0,2,Global Forest Watch,2000-2025 cumulative
+TEMPANOM,°C,-3.0,5.0,10,Our World in Data (Copernicus ERA5),recent annual
+SPEI,index,-5.0,5.0,10,World Bank CCKP,recent annual
+ND_E,score 0-1,0.0,1.0,10,ND-GAIN,latest release (2022 data)
+ND_S,score 0-1,0.0,1.0,10,ND-GAIN,latest release (2022 data)
+ND_AC,score 0-1,0.0,1.0,10,ND-GAIN,latest release (2022 data)
+CH_E,band 0-100,0.0,100.0,10,World Bank CHRI,2024 release
+CH_S,band 0-100,0.0,100.0,10,World Bank CHRI,2024 release
+CH_AC,band 0-100,0.0,100.0,10,World Bank CHRI,2024 release
+CMNN_DALY,"DALYs per 100,000",0.0,200000.0,10,IHME GBD,2021
+WASH_DEATHS,deaths (count),0.0,–,10,WHO GHO (SDG 3.9.2),2019
+GDPPC,int$ PPP,0.0,–,10,IMF WEO (via Worldometer),2025 estimate
+POV,%,0.0,100.0,10,World Bank PIP,survey year varies (see Table S35)
+POU_A,%,0.0,100.0,10,FAO,2021-2023 average
+URBAN,%,0.0,100.0,0,UN WPP / WDI,2023-2024
+POP_M,millions,0.0,–,10,UN WPP,2024
+FSCH,years,0.0,20.0,10,UNDP HDR 2025,2023
+FLFP,%,0.0,100.0,2,ILO modelled estimates,2023-2024
+AGEDEP,%,0.0,150.0,2,UN WPP,2023-2024
+GOVEFF,WGI estimate,-2.5,2.5,10,Worldwide Governance Indicators,2023
+POLSTAB,WGI estimate,-2.5,2.5,10,Worldwide Governance Indicators,2023
+CORRUPT,WGI estimate,-2.5,2.5,10,Worldwide Governance Indicators,2023
+HEPC,current US$,0.0,–,10,WHO GHED / WDI,2021-2022
+PHYS,"per 10,000",0.0,200.0,10,WHO NHWA / WDI,2022-2023 (see Table S35)
+NURSE,"per 10,000",0.0,300.0,10,WHO NHWA / WDI,2022-2023 (see Table S35)
+SIGI,score 0-100,0.0,100.0,10,OECD SIGI,2023
+DHSDEC,%,0.0,100.0,10,DHS (via World Bank Gender Data Portal),survey year varies
+SDG561,%,0.0,100.0,10,UNFPA (DHS),survey year varies
+CHILDMAR,%,0.0,100.0,10,"UNICEF (DHS, MICS)",survey year varies (see Table S35)
+TRUST,index,–,–,10,Afrobarometer,Round 9 (2021-2023)
+EXCL_EPR,% of population,0.0,100.0,10,Ethnic Power Relations,2021
+EXCL_VDEM,index,–,–,10,V-Dem,2023-2024
+ETHFRAC,index 0-1,0.0,1.0,10,HIEF,2013 (last year of series)
+VACCONF,%,0.0,100.0,10,Wellcome Global Monitor,2018
+TRUSTDOC,%,0.0,100.0,10,Wellcome Global Monitor / Ipsos,2018-2023
+RELIG,index,–,–,10,Pew Research Center,2025 report
+KINSHIP,index,–,–,10,Giuliano and Nunn (2018),ancestral (time-invariant)
+WATERCOLL,%,0.0,100.0,10,WHO/UNICEF JMP,2022 (2023 report)

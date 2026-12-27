@@ -1,0 +1,15 @@
+﻿Indicator,Target t (score 100),Basis of t,Worst w (score 0),Basis of w,Mean score,% at target
+Maternal mortality ratio,70.00,SDG 3.1,738.20,97.5th percentile,44.7,6.2
+Skilled birth attendance,100.00,Universal coverage,35.05,2.5th percentile,63.9,6.2
+Adolescent birth rate,30.68,Mean of 5 best SSA performers,173.67,97.5th percentile,54.6,6.2
+FP demand satisfied (modern),75.00,SDG benchmark (75%),7.34,2.5th percentile,59.6,14.6
+Under-5 mortality,25.00,SDG 3.2,109.02,97.5th percentile,49.3,8.3
+Neonatal mortality,12.00,SDG 3.2,38.16,97.5th percentile,56.0,8.3
+DTP3 coverage,90.00,IA2030 (90%),53.75,2.5th percentile,72.7,31.2
+Stunting,9.58,Mean of 5 best SSA performers,49.71,97.5th percentile,58.8,6.2
+HIV incidence,0.08,Mean of 5 best SSA performers,2.25,97.5th percentile,55.0,2.1
+TB incidence,27.80,Mean of 5 best SSA performers,421.47,97.5th percentile,40.3,6.2
+Malaria incidence,1.00,Pre-elimination threshold,352.22,97.5th percentile,26.9,14.6
+Malaria mortality,1.00,Near-elimination floor,111.48,97.5th percentile,38.2,14.6
+UHC service coverage index,100.00,Universal coverage,30.52,2.5th percentile,28.2,0.0
+Out-of-pocket share,15.00,WHO financial-protection benchmark,67.36,97.5th percentile,59.2,20.8

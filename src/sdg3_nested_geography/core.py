@@ -81,7 +81,7 @@ LABEL = {  # readable names used in tables and figures
     "MAL_INC": "Malaria incidence", "MAL_MORT": "Malaria mortality", "SCI": "UHC service coverage index",
     "OOP": "Out-of-pocket share",
     "Y": "SDG3-PI", "X1": "X₁ Climate vulnerability (ND-GAIN)", "X2": "X₂ Environmental deprivation",
-    "M1": "M₁ Poverty", "M2": "M₂ Health-system pressure", "lnHEPC": "ln health expenditure pc",
+    "M1": "M₁ Poverty", "M2": "M₂ Health-system capacity", "lnHEPC": "ln health expenditure pc",
     "URBAN": "Urban share", "lnGDP": "ln GDP pc", "GOV": "Governance", "FSCH": "Female schooling",
     "X1_HAZ": "X₁ Observed hazard (temperature + drought)", "X1_CHRI": "X₁ Climate vulnerability (CHRI)",
     "X1_EXP": "X₁ ND-GAIN exposure", "X1_TEMP": "X₁ Temperature anomaly", "TREELOSS": "Tree-cover loss 2000–2025",
@@ -240,6 +240,14 @@ def stage1_clean(xlsx):
 DIRECTION = {"MMR": -1, "SBA": 1, "ABR": -1, "FP": 1, "U5MR": -1, "NMR": -1, "DTP3": 1, "STUNT": -1,
              "HIV": -1, "TB": -1, "MAL_INC": -1, "MAL_MORT": -1, "SCI": 1, "OOP": -1}
 IS_RATE = {"MMR", "ABR", "U5MR", "NMR", "HIV", "TB", "MAL_INC", "MAL_MORT"}
+TARGETS = {  # 2030 target t per indicator (configuration; "best5" = mean of the five best SSA performers)
+    "MMR": (70, "SDG 3.1"), "SBA": (100, "Universal coverage"), "ABR": ("best5", "Mean of 5 best SSA performers"),
+    "FP": (75, "SDG benchmark (75%)"), "U5MR": (25, "SDG 3.2"), "NMR": (12, "SDG 3.2"), "DTP3": (90, "IA2030 (90%)"),
+    "STUNT": ("best5", "Mean of 5 best SSA performers"), "HIV": ("best5", "Mean of 5 best SSA performers"),
+    "TB": ("best5", "Mean of 5 best SSA performers"), "MAL_INC": (1.0, "Pre-elimination threshold"),
+    "MAL_MORT": (1.0, "Near-elimination floor"), "SCI": (100, "Universal coverage"),
+    "OOP": (15, "WHO financial-protection benchmark")}
+
 UNITS = {"MMR": "per 100,000 live births", "SBA": "%", "ABR": "per 1,000 women 15–19", "FP": "%",
          "U5MR": "per 1,000 live births", "NMR": "per 1,000 live births", "DTP3": "%", "STUNT": "% under-5",
          "HIV": "per 1,000 uninfected", "TB": "per 100,000", "MAL_INC": "per 1,000 at risk",
@@ -251,14 +259,7 @@ def stage2_index(d):
         s = d[v].dropna()
         return float(s.nsmallest(5).mean()) if DIRECTION[v] < 0 else float(s.nlargest(5).mean())
 
-    target = {"MMR": (70, "SDG 3.1"), "SBA": (100, "Universal coverage"),
-              "ABR": (best5("ABR"), "Mean of 5 best SSA performers"), "FP": (75, "SDG benchmark (75%)"),
-              "U5MR": (25, "SDG 3.2"), "NMR": (12, "SDG 3.2"), "DTP3": (90, "IA2030 (90%)"),
-              "STUNT": (best5("STUNT"), "Mean of 5 best SSA performers"),
-              "HIV": (best5("HIV"), "Mean of 5 best SSA performers"),
-              "TB": (best5("TB"), "Mean of 5 best SSA performers"),
-              "MAL_INC": (1.0, "Pre-elimination threshold"), "MAL_MORT": (1.0, "Near-elimination floor"),
-              "SCI": (100, "Universal coverage"), "OOP": (15, "WHO financial-protection benchmark")}
+    target = {k: ((best5(k) if t == "best5" else t), src) for k, (t, src) in TARGETS.items() if k in DIRECTION}
     steps, norm = [], pd.DataFrame(index=d.index)
     for dim, vs in DIMS.items():
         for v in vs:
@@ -437,7 +438,7 @@ def stage3_constructs(d, D, m_imp=20):
         for v in ["ND_E", "ND_S", "ND_AC", "TEMPANOM", "TREELOSS", "SPEI", "RELIG"]:
             out[v] = B[v]
         out["M1"] = B["POV"]
-        out["M2"] = B["lnDALY_HW"]
+        out["M2"] = B["lnHW"]  # M2 health-system capacity: ln (physicians + nurses and midwives) per 10,000
         for v in ["lnGDP", "lnHEPC", "URBAN", "FSCH", "FLFP", "AGEDEP", "lnHW"]:
             out[v] = B[v]
         out["Y"] = B["SDG3PI"]
@@ -447,12 +448,13 @@ def stage3_constructs(d, D, m_imp=20):
         return out
 
     K0 = make(B0)
+    K0["M2_PRESSURE"] = B0["lnDALY_HW"]
     mi = []
     for m in range(m_imp):  # chained-equation imputation with posterior draws, m = 20
         imp = IterativeImputer(estimator=BayesianRidge(), max_iter=50, sample_posterior=True, random_state=100 + m)
         Bm = pd.DataFrame(imp.fit_transform(base[cols]), index=base.index, columns=cols)
         Bm = Bm.where(base[cols].isna(), base[cols])
-        mi.append(make(Bm))
+        mi.append(make(Bm).assign(M2_PRESSURE=Bm["lnDALY_HW"]))
     corr = lambda a, b: float(pd.concat([a, b], axis=1).corr().iloc[0, 1])
     val = pd.DataFrame([
         ("corr(X₁ ND-GAIN composite, CHRI composite)", corr(K0.X1, K0.X1_CHRI)),
@@ -475,7 +477,7 @@ def stage3_constructs(d, D, m_imp=20):
     ], columns=["Check", "Value"])
     dv = {"X1": "X₁ Climate vulnerability (ND-GAIN composite, 0–1)", "X1_HAZ": "X₁ Observed hazard (PC score)",
           "TREELOSS": "Tree-cover loss 2000–2025 (%)", "X2": "X₂ Environmental deprivation (PC score)",
-          "M1": "M₁ Poverty ($3.00/day, %)", "M2": "M₂ ln CMNN DALYs per health worker",
+          "M1": "M₁ Poverty ($3.00/day, %)", "M2": "M₂ ln health workers per 10,000 (capacity)",
           "lnGDP": "Z ln GDP per capita (PPP)", "GOV": "Z Governance (PC score)",
           "lnHEPC": "Z ln health expenditure per capita (US$)", "URBAN": "Z Urban share (%)",
           "FSCH": "Z Female mean years of schooling", "C_A": "C-A Restrictive gender norms (PC score)",
@@ -491,8 +493,9 @@ def stage3_constructs(d, D, m_imp=20):
     cm.index = [short[i] for i in cm.index]
     cm.columns = [short[i] for i in cm.columns]
     miss = base.isna().sum()
+    spec_out = {k: dict(vars=v["vars"], sign=list(v["sign"]), mu=v["mu"], sd=v["sd"], load=v["load"]) for k, v in spec.items()}
     return dict(base=base, B0=B0, K0=K0, mi=mi, loads=pd.DataFrame(load_rows), val=val, desc=desc, corr=cm,
-                miss=miss)
+                miss=miss, spec=spec_out, cols=cols)
 
 
 # =============================================================================
@@ -584,7 +587,10 @@ def africa_geometries(countries):
     """48 SSA countries from Natural Earth (lowres); island states drawn as small discs."""
     import geopandas as gpd
     from shapely.geometry import Point
-    world = gpd.read_file(gpd.datasets.get_path("naturalearth_lowres"))
+    try:  # geopandas < 1.0 bundles the layer; otherwise use the copy shipped in data/naturalearth_lowres
+        world = gpd.read_file(gpd.datasets.get_path("naturalearth_lowres"))
+    except Exception:
+        world = gpd.read_file(Path(__file__).resolve().parents[2] / "data" / "naturalearth_lowres" / "naturalearth_lowres.shp")
     af = world[world.continent == "Africa"].copy()
     nm = {"Central African Rep.": "Central African Republic", "Congo": "Congo, Rep.", "Dem. Rep. Congo": "Congo, Dem. Rep.",
           "Eq. Guinea": "Equatorial Guinea", "Gambia": "Gambia, The", "S. Sudan": "South Sudan", "eSwatini": "Eswatini",
@@ -623,7 +629,7 @@ def stage5_spatial(K0, D, n_ref=100):
     V = {"SDG3-PI": D.loc[K0.index, "SDG3-PI"], "Maternal health": D.loc[K0.index, "Maternal health"],
          "Child health": D.loc[K0.index, "Child health"], "Communicable disease": D.loc[K0.index, "Communicable disease"],
          "UHC": D.loc[K0.index, "UHC"], "X₁ climate vulnerability (ND-GAIN)": K0["X1"],
-         "X₂ environmental deprivation": K0["X2"], "M₁ poverty": K0["M1"], "M₂ health-system pressure": K0["M2"],
+         "X₂ environmental deprivation": K0["X2"], "M₁ poverty": K0["M1"], "M₂ health-system capacity": K0["M2"],
          "Temperature anomaly (°C)": K0["TEMPANOM"], "Tree-cover loss 2000–2025 (%)": K0["TREELOSS"],
          "C-A restrictive gender norms": K0["C_A"], "C-B social cohesion": K0["C_B"],
          "C-C health-cultural orientation": K0["C_C"], "C-D cultural-ecological practice": K0["C_D"]}
@@ -689,7 +695,8 @@ def pool(dfs, y, xs):
         vars_.append(np.diag(r.cov_params().values))
         r2.append(r.rsquared_adj)
     Q, U, m = np.array(ests), np.array(vars_), len(dfs)
-    qbar, ubar, b = Q.mean(0), U.mean(0), Q.var(0, ddof=1)
+    qbar, ubar = Q.mean(0), U.mean(0)
+    b = Q.var(0, ddof=1) if m > 1 else np.zeros_like(qbar)   # a single dataset has no between-imputation variance
     T = ubar + (1 + 1 / m) * b
     rm = (1 + 1 / m) * b / np.where(ubar > 0, ubar, 1e-12)
     dfree = (m - 1) * (1 + 1 / np.where(rm > 0, rm, 1e-12)) ** 2
@@ -799,12 +806,12 @@ def _effects(p, cvals=None):
         e["X₂ → M₂ → Y (a₂₂·b₂)"] = p["a22"] * p["b2"]
         e["X₂ → M₁ → M₂ → Y (a₁₂·d₂₁·b₂)"] = p["a12"] * p["d21"] * p["b2"]
         e["IE₁ livelihood pathway"] = p["a11"] * p["b1"] + p["a11"] * p["d21"] * p["b2"]
-        e["IE₂ burden pathway"] = p["a22"] * p["b2"]
-        e["Contrast IE₁ − IE₂"] = e["IE₁ livelihood pathway"] - e["IE₂ burden pathway"]
+        e["IE₂ capacity pathway"] = p["a22"] * p["b2"]
+        e["Contrast IE₁ − IE₂"] = e["IE₁ livelihood pathway"] - e["IE₂ capacity pathway"]
         t1 = p["a11"] * p["b1"] + p["a21"] * p["b2"] + p["a11"] * p["d21"] * p["b2"]
         t2 = p["a12"] * p["b1"] + p["a22"] * p["b2"] + p["a12"] * p["d21"] * p["b2"]
-        e["X₁ total indirect"], e["X₁ direct (c′₁)"], e["X₁ total effect"] = t1, p["c1"], t1 + p["c1"]
-        e["X₂ total indirect"], e["X₂ direct (c′₂)"], e["X₂ total effect"] = t2, p["c2"], t2 + p["c2"]
+        e["X₁ total indirect association"], e["X₁ direct association (c′₁)"], e["X₁ total association"] = t1, p["c1"], t1 + p["c1"]
+        e["X₂ total indirect association"], e["X₂ direct association (c′₂)"], e["X₂ total association"] = t2, p["c2"], t2 + p["c2"]
         for k in ["a11", "a12", "a21", "a22", "d21", "b1", "b2", "c1", "c2"]:
             e["path " + k] = p[k]
     else:
@@ -856,7 +863,8 @@ def stage7_mediation(mi, B=250):
     alt = {}
     for lab, swap in [("ND-GAIN exposure only", {"X1": "X1_EXP"}), ("CHRI (E + S − AC)", {"X1": "X1_CHRI"}),
                       ("Observed hazard (temperature + drought)", {"X1": "X1_HAZ"}),
-                      ("X₂ with unsafe-WASH deaths", {"X2": "X2_OLD"})]:
+                      ("X₂ with unsafe-WASH deaths", {"X2": "X2_OLD"}),
+                      ("M₂ = CMNN DALYs per health worker (original pressure measure)", {"M2": "M2_PRESSURE"})]:
         alt[lab] = _run_mediation([df.assign(**{k: df[v] for k, v in swap.items()}) for df in mi], rng, B)
     mod = {C: _run_mediation(mi, rng, B, C) for C in ["C_A", "C_B", "C_C", "C_D"]}
     rho1, rho2 = [], []
@@ -868,7 +876,7 @@ def stage7_mediation(mi, B=250):
         _, eM2 = _ols(s.M2.values, np.column_stack([s.X1, s.X2, s.M1, Zm]))
         _, eY2 = _ols(s.Y.values, np.column_stack([s.X1, s.X2, s.M1, Zm]))
         rho1.append(np.corrcoef(eM1, eY1)[0, 1]); rho2.append(np.corrcoef(eM2, eY2)[0, 1])
-    sens = pd.DataFrame({"Mediator": ["M₁ poverty", "M₂ health-system pressure"],
+    sens = pd.DataFrame({"Mediator": ["M₁ poverty", "M₂ health-system capacity"],
                          "ρ* at which the indirect effect falls to zero": [np.mean(rho1), np.mean(rho2)]})
     expo = []
     for C in ["C_A", "C_B", "C_C", "C_D"]:  # exposure juncture: does culture sort countries into deprivation?
@@ -1065,7 +1073,7 @@ FIG_CAPTIONS = {
     'Figure_S2': ('Fig. S2', '(a) Climate vulnerability (ND-GAIN composite); (b) recent annual temperature anomaly (°C); (c) tree-cover loss 2000–2025 (% of 2000 cover). Map lines do not necessarily depict accepted national boundaries.'),
     'Figure_S3': ('Fig. S3', 'Mean SDG3-PI and dimension scores in Africa Eastern & Southern and Africa Western & Central (95% confidence intervals). Welch t-test: *** p < 0.001, ** p < 0.01, * p < 0.05, n.s. not significant.'),
     'Figure_S4': ('Fig. S4', 'Standardised cluster profiles: each bar is the cluster mean in standard deviations from the 48-country mean.'),
-    'Figure_S5': ('Fig. S5', 'Conditional indirect effects at the 10th, 50th and 90th percentiles of each cultural construct (95% bias-corrected intervals). Circles: burden pathway IE₂; squares: livelihood pathway IE₁; filled markers exclude zero.'),
+    'Figure_S5': ('Fig. S5', 'Conditional indirect effects at the 10th, 50th and 90th percentiles of each cultural construct (95% bias-corrected intervals). Circles: capacity pathway IE₂; squares: livelihood pathway IE₁; filled markers exclude zero.'),
     'Figure_S6': ('Fig. S6', 'Exposure juncture: standardised association of each cultural construct with environmental deprivation, controlling for ln GDP per capita and governance (95% confidence intervals; filled markers p < 0.05).'),
     'Figure_S7': ('Fig. S7', 'Health Belief Model extension: standardised associations of (a) health-cultural orientation and (b) restrictive gender norms with service uptake (shaded) and mortality, net of environmental deprivation, governance, income and schooling (95% confidence intervals; filled markers p < 0.05).'),
     'Figure_S8': ('Fig. S8', 'Standardised coefficients (95% confidence intervals) for SDG3-PI from model (2), with structural controls, and model (6), adding the four cultural constructs. Filled markers: p < 0.05. HC3 errors pooled across 20 imputations.'),
@@ -1270,6 +1278,8 @@ def run_analysis(xlsx, boot=250, gapref=100, verbose=True):
     """Run the full analysis on the study workbook and return the results dictionary used by every script."""
     say = print if verbose else (lambda *a, **k: None)
     say("Sections 1-2  screening and SDG3-PI"); d, orig, screen, cmap = stage1_clean(xlsx)
+    from .schema import validate_workbook
+    schema_report = validate_workbook(orig, expected_countries=list(AFE) + [c for c in sum(AU.values(), []) if c not in AFE])
     D, norm, steps, wtab, rob, kx = stage2_index(d)
     say("Section 3     constructs and multiple imputation"); C = stage3_constructs(d, D)
     say("Section 4     nested inequality"); ineq, comp, au, reg = stage4_inequality(d, D)
@@ -1278,5 +1288,5 @@ def run_analysis(xlsx, boot=250, gapref=100, verbose=True):
     say("Section 7     mediation (bootstrap)"); M = stage7_mediation(C["mi"], B=boot)
     say("Section 8     Health Belief Model extension"); H = stage8_hbm(C["mi"], d)
     SP = {k: v for k, v in SP.items() if k != "W"}  # spatial weights are not needed downstream
-    return dict(d=d, orig=orig, screen=screen, cmap=cmap, D=D, steps=steps, wtab=wtab, rob=rob, kx=kx, C=C, ineq=ineq,
+    return dict(d=d, orig=orig, screen=screen, cmap=cmap, schema=schema_report, D=D, steps=steps, wtab=wtab, rob=rob, kx=kx, C=C, ineq=ineq,
                 comp=comp, au=au, reg=reg, SP=SP, E=E, M=M, H=H)

@@ -1,0 +1,7 @@
+﻿Model,Predictors,Residual df,Max VIF,Variable with max VIF,Mean VIF,Condition number
+(1) Core equation,5,42,2.82,X₂ Environmental deprivation,2.05,3.59
+(2) + structural controls Z,8,39,6.12,ln GDP pc,3.22,6.62
+(3) X₁ = observed hazard,8,39,5.64,ln GDP pc,3.39,6.37
+(4) X₁ = CHRI,8,39,6.70,X₁ Climate vulnerability (CHRI),4.24,8.26
+(5) + tree-cover loss,9,38,6.13,ln GDP pc,3.09,6.66
+(6) + cultural constructs,12,35,7.17,ln GDP pc,4.02,8.99

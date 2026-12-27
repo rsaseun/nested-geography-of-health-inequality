@@ -1,0 +1,10 @@
+﻿Component,Mean,SD,Min,Max,r with ln GDP pc,r with SDG3-PI
+ND-GAIN exposure,0.536,0.042,0.458,0.630,−0.14,0.19
+ND-GAIN sensitivity,0.406,0.082,0.232,0.636,−0.55,−0.29
+ND-GAIN capacity deficit,0.542,0.073,0.428,0.734,−0.56,−0.45
+ND-GAIN composite (X₁),0.495,0.054,0.405,0.612,−0.57,−0.30
+CHRI exposure,35.833,17.238,15.000,75.000,−0.27,−0.37
+CHRI sensitivity,60.000,17.865,15.000,95.000,−0.67,−0.77
+CHRI adaptive capacity,19.792,11.107,5.000,45.000,0.71,0.63
+CHRI composite (E + S − AC),76.042,35.624,−15.000,155.000,−0.69,−0.76
+Observed hazard (PC score),0.000,1.117,−2.083,3.249,−0.23,−0.26

@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Fig. S5. Conditional indirect effects at the 10th, 50th and 90th percentiles of each cultural construct
-(95% bias-corrected intervals). Circles: burden pathway IE₂; squares: livelihood pathway IE₁;
+(95% bias-corrected intervals). Circles: capacity pathway IE₂; squares: livelihood pathway IE₁;
 filled markers exclude zero.
 
 Output : outputs/figures/Figure_S5.png  (600 dpi, Elsevier double-column (190 mm) width)
@@ -30,7 +30,7 @@ def figS5_conditional(M, path):
         ax.axhline(0, color="#999", lw=0.5, ls="--")
         ax.set_xticks([0, 1, 2]); ax.set_xticklabels(["P10", "P50", "P90"]); ax.set_title(LABEL[C].replace(" ", "\n", 1), fontsize=6.8)
     axes[0].set_ylabel("Conditional indirect effect (95% BC CI)")
-    axes[-1].plot([], [], "o", color=OKABE["verm"], label="IE₂ burden pathway")
+    axes[-1].plot([], [], "o", color=OKABE["verm"], label="IE₂ capacity pathway")
     axes[-1].plot([], [], "s", color="#777", label="IE₁ livelihood pathway")
     axes[-1].legend(loc="lower right", fontsize=6)
     _save(fig, path)

@@ -1,0 +1,9 @@
+﻿Feature,SDG Index and Dashboards,GBD health-related SDG estimates,This pipeline
+Primary output,Country index and dashboards (trend and level ratings),Modelled indicator estimates and an SDG index with uncertainty intervals,"Country index plus scale-decomposed inequality, spatial clusters and association modules"
+Missing data,Countries with insufficient data are not ranked or are flagged,Gaps filled by statistical modelling across locations and years,Multiple imputation (m = 20); every estimate pooled with Rubin's rules
+Cell-level provenance shown to users,Source and year documented per indicator,Input sources documented in a source catalogue; outputs are modelled,"Observed, structural zero or imputed status for every cell (Fig. 3a); reference year per cell (Table S36)"
+Uncertainty carried into rankings and models,Not reported for ranks,Uncertainty intervals for estimates,Imputation and sampling uncertainty in every coefficient and indirect association
+Inequality across nested scales,Regional averages,Location-level estimates,Between- and within-region Theil decomposition for two partitions
+Alternative measures run in parallel,Independent statistical audit of the index,Not a standard output,"Alternative weights, aggregations, climate indices, mediators and composites as standard modules"
+Re-running by users,Methods and data published,Methods and code published for many components,"One command regenerates every table, figure and quoted number from open code and data"
+Main decision use,Benchmarking progress across countries,Global and national burden and target attainment,"Locating shortfalls and their scale, testing levers and identifying peer countries for policy learning"

@@ -1,0 +1,25 @@
+﻿Effect,Estimate,95% BC CI,CI excludes 0
+X₁ → M₁ → Y (a₁₁·b₁),0.004,"[−0.023, 0.076]",No
+X₁ → M₂ → Y (a₂₁·b₂),0.022,"[−0.018, 0.134]",No
+X₁ → M₁ → M₂ → Y (a₁₁·d₂₁·b₂),0.000,"[−0.007, 0.025]",No
+X₂ → M₁ → Y (a₁₂·b₁),−0.019,"[−0.170, 0.117]",No
+X₂ → M₂ → Y (a₂₂·b₂),−0.046,"[−0.202, 0.020]",No
+X₂ → M₁ → M₂ → Y (a₁₂·d₂₁·b₂),−0.002,"[−0.065, 0.036]",No
+IE₁ livelihood pathway,0.005,"[−0.023, 0.079]",No
+IE₂ capacity pathway,−0.046,"[−0.202, 0.020]",No
+Contrast IE₁ − IE₂,0.050,"[−0.031, 0.203]",No
+X₁ total indirect association,0.026,"[−0.034, 0.121]",No
+X₁ direct association (c′₁),0.041,"[−0.146, 0.241]",No
+X₁ total association,0.067,"[−0.115, 0.241]",No
+X₂ total indirect association,−0.067,"[−0.265, 0.082]",No
+X₂ direct association (c′₂),−0.506,"[−0.762, −0.183]",Yes
+X₂ total association,−0.572,"[−0.786, −0.318]",Yes
+path a11,−0.105,"[−0.378, 0.150]",No
+path a12,0.496,"[0.185, 0.924]",Yes
+path a21,0.107,"[−0.107, 0.338]",No
+path a22,−0.222,"[−0.572, 0.166]",No
+path d21,−0.019,"[−0.317, 0.372]",No
+path b1,−0.039,"[−0.275, 0.239]",No
+path b2,0.205,"[−0.072, 0.476]",No
+path c1,0.041,"[−0.146, 0.241]",No
+path c2,−0.506,"[−0.762, −0.183]",Yes

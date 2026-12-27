@@ -1,0 +1,31 @@
+﻿Alternative measure,Quantity,Estimate,95% BC CI,CI excludes 0
+ND-GAIN exposure only,a₂₂ X₂ → M₂,−0.211,"[−0.592, 0.211]",No
+ND-GAIN exposure only,a₁₁ X₁ → M₁,0.024,"[−0.214, 0.280]",No
+ND-GAIN exposure only,IE₁ livelihood pathway,−0.001,"[−0.067, 0.025]",No
+ND-GAIN exposure only,IE₂ capacity pathway,−0.043,"[−0.202, 0.030]",No
+ND-GAIN exposure only,X₁ total association,0.079,"[−0.089, 0.229]",No
+ND-GAIN exposure only,X₂ total association,−0.556,"[−0.785, −0.282]",Yes
+CHRI (E + S − AC),a₂₂ X₂ → M₂,−0.149,"[−0.508, 0.191]",No
+CHRI (E + S − AC),a₁₁ X₁ → M₁,0.075,"[−0.378, 0.542]",No
+CHRI (E + S − AC),IE₁ livelihood pathway,−0.004,"[−0.109, 0.041]",No
+CHRI (E + S − AC),IE₂ capacity pathway,−0.031,"[−0.200, 0.028]",No
+CHRI (E + S − AC),X₁ total association,−0.126,"[−0.463, 0.165]",No
+CHRI (E + S − AC),X₂ total association,−0.559,"[−0.780, −0.304]",Yes
+Observed hazard (temperature + drought),a₂₂ X₂ → M₂,−0.231,"[−0.583, 0.156]",No
+Observed hazard (temperature + drought),a₁₁ X₁ → M₁,−0.339,"[−0.629, −0.104]",Yes
+Observed hazard (temperature + drought),IE₁ livelihood pathway,0.021,"[−0.069, 0.151]",No
+Observed hazard (temperature + drought),IE₂ capacity pathway,−0.050,"[−0.214, 0.022]",No
+Observed hazard (temperature + drought),X₁ total association,0.010,"[−0.192, 0.185]",No
+Observed hazard (temperature + drought),X₂ total association,−0.584,"[−0.832, −0.306]",Yes
+X₂ with unsafe-WASH deaths,a₂₂ X₂ → M₂,−0.287,"[−0.669, 0.057]",No
+X₂ with unsafe-WASH deaths,a₁₁ X₁ → M₁,−0.112,"[−0.356, 0.146]",No
+X₂ with unsafe-WASH deaths,IE₁ livelihood pathway,0.014,"[−0.015, 0.096]",No
+X₂ with unsafe-WASH deaths,IE₂ capacity pathway,−0.057,"[−0.246, 0.014]",No
+X₂ with unsafe-WASH deaths,X₁ total association,0.063,"[−0.123, 0.224]",No
+X₂ with unsafe-WASH deaths,X₂ total association,−0.485,"[−0.752, −0.151]",Yes
+M₂ = CMNN DALYs per health worker (original pressure measure),a₂₂ X₂ → M₂,0.327,"[0.012, 0.629]",Yes
+M₂ = CMNN DALYs per health worker (original pressure measure),a₁₁ X₁ → M₁,−0.105,"[−0.396, 0.142]",No
+M₂ = CMNN DALYs per health worker (original pressure measure),IE₁ livelihood pathway,0.005,"[−0.021, 0.079]",No
+M₂ = CMNN DALYs per health worker (original pressure measure),IE₂ capacity pathway,−0.103,"[−0.277, −0.008]",Yes
+M₂ = CMNN DALYs per health worker (original pressure measure),X₁ total association,0.067,"[−0.108, 0.243]",No
+M₂ = CMNN DALYs per health worker (original pressure measure),X₂ total association,−0.572,"[−0.801, −0.327]",Yes

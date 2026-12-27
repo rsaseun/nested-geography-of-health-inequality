@@ -1,0 +1,15 @@
+﻿Dimension,Indicator,Raw value,Target t,Worst w,Logged,Score,Weight
+Maternal health,Maternal mortality ratio,149.00,70.00,738.20,Yes,67.9,0.246
+Maternal health,Skilled birth attendance,89.00,100.00,35.05,No,83.1,0.295
+Maternal health,Adolescent birth rate,45.80,30.68,173.67,No,89.4,0.210
+Maternal health,FP demand satisfied (modern),77.30,75.00,7.34,No,100.0,0.249
+Child health,Under-5 mortality,38.80,25.00,109.02,Yes,70.2,0.370
+Child health,Neonatal mortality,20.70,12.00,38.16,No,66.7,0.313
+Child health,DTP3 coverage,88.00,90.00,53.75,No,94.5,0.144
+Child health,Stunting,18.40,9.58,49.71,No,78.0,0.173
+Communicable disease,HIV incidence,0.25,0.08,2.25,Yes,66.3,0.250
+Communicable disease,TB incidence,207.00,27.80,421.47,Yes,26.2,0.250
+Communicable disease,Malaria incidence,74.17,1.00,352.22,Yes,26.6,0.250
+Communicable disease,Malaria mortality,6.21,1.00,111.48,Yes,61.3,0.250
+UHC,UHC service coverage index,57.00,100.00,30.52,No,38.1,0.500
+UHC,Out-of-pocket share,24.25,15.00,67.36,No,82.3,0.500

@@ -1,0 +1,73 @@
+﻿Code,Workbook heading,Framework construct,n (of 48),Assessment
+MMR,Maternal health,Y – Maternal health,48,Fit
+SBA,Maternal health,Y – Maternal health,48,Fit
+ABR,Maternal health,Y – Maternal health,48,Fit
+FP,Maternal health,Y – Maternal health,47,Fit
+U5MR,Child health,Y – Child health,48,Fit
+NMR,Child health,Y – Child health,48,Fit
+DTP3,Child health,Y – Child health,48,Fit
+MCV1,Child health,Not used,48,Redundant with DTP3
+STUNT,Child health,Y – Child health,48,Fit
+HIV,Communicable disease,Y – Communicable,48,Fit
+TB,Communicable disease,Y – Communicable,48,Fit
+MAL_INC,Communicable disease,Y – Communicable,45,Fit; structural zeros
+MAL_MORT,Communicable disease,Y – Communicable,48,Fit
+SCI,Universal health coverage,Y – UHC,48,Fit
+FINHARD,Universal health coverage,Descriptive only,48,Fit
+OOP,Universal health coverage,Y – UHC,48,Fit
+WATER_B,Environmental deprivation,X₂,48,Fit (at least basic service)
+SAN_SM,Environmental deprivation,X₂,47,Fit
+CLEANFUEL,Environmental deprivation,X₂,48,Fit
+PM25,Environmental deprivation,X₂,48,Fit
+TREELOSS,Environmental deprivation,Land degradation (robustness),48,Fit
+TEMPANOM,Environmental deprivation,X₁ observed hazard (robustness),48,Fit
+SPEI,Environmental deprivation,X₁ observed hazard (robustness),48,Fit
+ND_E,Climate-health vulnerability,X₁ (exposure),47,Fit
+ND_S,Climate-health vulnerability,X₁ (sensitivity),47,Fit
+ND_AC,Climate-health vulnerability,X₁ (capacity deficit),47,Fit
+CH_E,Climate-health vulnerability,X₁ robustness (CHRI),48,Fit (banded)
+CH_S,Climate-health vulnerability,X₁ robustness (CHRI),48,Fit (embeds health status)
+CH_AC,Climate-health vulnerability,X₁ robustness (CHRI),48,Fit (banded)
+CMNN_DALY,Burden of disease,M₂ numerator,48,Fit
+AP_MORT,Burden of disease,Not used (outcome-like),48,Fit
+WASH_DEATHS,Burden of disease,X₂ validation (as rate),48,Counts converted to rate
+GDPPC,Economic conditions,Z,48,Fit
+POV_A,Economic conditions,M₁ (duplicate),46,Duplicate
+GINI,Economic conditions,Descriptive,46,Fit
+UNEMP,Economic conditions,Descriptive,46,Fit
+GOVEXP,Economic conditions,Descriptive,48,Fit
+POU_A,Food security,M₁ (second indicator),43,Fit
+FIES,Food security,Descriptive,44,Fit
+POPGROW,Gender and social inequality,Z – demographic,48,Mis-grouped
+TFR,Gender and social inequality,Z – demographic,48,Mis-grouped
+URBAN,Gender and social inequality,Z,48,Mis-grouped
+DENSITY,Gender and social inequality,Z – demographic,48,Mis-grouped
+AGEDEP,Gender and social inequality,Z – demographic,47,Mis-grouped
+POP_M,Gender and social inequality,Population weights,48,Mis-grouped
+FSCH_A,Gender and social inequality,Not used,48,Label/value mismatch
+FLFP_A,Gender and social inequality,Not used,45,Duplicate
+GII,Gender and social inequality,Removed,43,Circular with Y
+HDI,Gender and social inequality,Removed,48,Circular with Y
+GOVEFF,Institutional capacity,Z (governance),47,Fit
+POLSTAB,Institutional capacity,Z (governance),47,Fit
+CORRUPT,Institutional capacity,Z (governance),47,Fit
+HEPC,Institutional capacity,Z,47,Fit (current US$)
+PHYS,Institutional capacity,M₂ denominator,48,Fit
+NURSE,Institutional capacity,M₂ denominator,48,Fit
+POV,Poverty,M₁,47,Fit
+POU_B,Poverty,Not used,43,Duplicate
+FSCH,Gender structure,Z,47,Fit
+FLFP,Gender structure,Z,48,Fit
+SIGI,Gender structure,C-A,39,Fit
+DHSDEC,Gender structure,C-A,38,Fit (DHS countries)
+SDG561,Gender structure,C-A,38,Fit (DHS countries)
+CHILDMAR,Gender structure,C-A,43,Fit
+TRUST,Social cohesion & trust,C-B,44,Fit
+EXCL_EPR,Social cohesion & trust,C-B,48,Fit
+EXCL_VDEM,Social cohesion & trust,C-B,48,Fit
+ETHFRAC,Social cohesion & trust,C-B,48,Fit
+VACCONF,Health-cultural orientation,C-C,48,Fit
+TRUSTDOC,Health-cultural orientation,C-C,48,Fit
+RELIG,Health-cultural orientation,Descriptive,48,Does not load with C-C
+KINSHIP,Cultural-ecological practice,C-D,48,Fit
+WATERCOLL,Cultural-ecological practice,C-D,48,Fit

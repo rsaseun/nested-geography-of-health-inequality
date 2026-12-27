@@ -1,0 +1,14 @@
+﻿Path or association,Estimate,95% bias-corrected CI,CI excludes 0
+a₁₂  X₂ → M₁,0.496,"[0.185, 0.924]",Yes
+a₂₂  X₂ → M₂,−0.222,"[−0.572, 0.166]",No
+a₁₁  X₁ → M₁,−0.105,"[−0.378, 0.150]",No
+b₁  M₁ → Y,−0.039,"[−0.275, 0.239]",No
+b₂  M₂ → Y,0.205,"[−0.072, 0.476]",No
+d₂₁  M₁ → M₂,−0.019,"[−0.317, 0.372]",No
+IE₁ livelihood pathway (a₁₁b₁ + a₁₁d₂₁b₂),0.005,"[−0.023, 0.079]",No
+IE₂ capacity pathway (a₂₂b₂),−0.046,"[−0.202, 0.020]",No
+Contrast IE₁ − IE₂,0.050,"[−0.031, 0.203]",No
+X₂ total indirect association,−0.067,"[−0.265, 0.082]",No
+X₂ direct association (c′₂),−0.506,"[−0.762, −0.183]",Yes
+X₂ total association,−0.572,"[−0.786, −0.318]",Yes
+X₁ total association,0.067,"[−0.115, 0.241]",No

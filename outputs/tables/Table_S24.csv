@@ -1,0 +1,11 @@
+﻿Variable,Spatial lag β,p,Spatial error β,p 
+M₁ Poverty,−0.096,0.366,−0.119,0.251
+X₂ Environmental deprivation,−0.579,< 0.001,−0.569,< 0.001
+X₁ Climate vulnerability (ND-GAIN),0.053,0.479,0.043,0.562
+ln health expenditure pc,−0.028,0.809,−0.011,0.916
+Urban share,−0.225,0.003,−0.251,0.001
+ln GDP pc,−0.263,0.072,−0.253,0.068
+Governance,0.461,< 0.001,0.455,< 0.001
+Female schooling,0.280,0.010,0.270,0.014
+ρ (spatial lag),−0.005,0.974,–,–
+λ (spatial error),–,–,0.262,0.198

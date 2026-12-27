@@ -1,0 +1,16 @@
+﻿Indicator,n,Best (country),Worst (country),Absolute gap,Relative gap,Pop.-weighted mean,AFE mean,AFW mean
+"Maternal mortality ratio (per 100,000)",48,3 (Seychelles),993 (Nigeria),990.0,331.0,410.7,239.7,397.8
+Skilled birth attendance (%),48,100 (Botswana),32 (Somalia),68.0,3.1,69.1,79.1,73.3
+"Adolescent birth rate (per 1,000)",48,20.8 (Mauritius),184.4 (Central African Republic),163.6,8.9,94.3,87.4,104.7
+"FP demand satisfied, modern (%)",47,84.8 (Zimbabwe),2.1 (Somalia),82.7,40.4,48.2,53.8,42.2
+"Under-5 mortality (per 1,000)",48,11.1 (Cabo Verde),115.6 (Nigeria),104.5,10.4,69.0,48.7,66.4
+"Neonatal mortality (per 1,000)",48,6.4 (São Tomé and Príncipe),39.5 (South Sudan),33.1,6.2,26.1,21.4,25.4
+DTP3 coverage (%),48,99 (Ghana),46 (Central African Republic),53.0,2.2,75.4,82.2,79.6
+Stunting (%),48,7.2 (Seychelles),56.5 (Burundi),49.3,7.8,31.0,28.1,24.0
+"HIV incidence (per 1,000)",48,0.01 (Somalia),2.4 (South Africa),2.4,240.0,0.5,0.7,0.4
+"TB incidence (per 100,000)",48,13 (Mauritius),548 (Lesotho),535.0,42.2,205.4,206.8,162.8
+"Malaria incidence (per 1,000 at risk)",48,0 (Lesotho),354.2 (Benin),354.2,–,214.5,127.1,220.3
+"Malaria mortality (per 100,000)",48,0 (Cabo Verde),131.2 (Sierra Leone),131.2,–,49.9,21.4,63.6
+UHC service coverage index,48,80 (Seychelles),26 (Chad),54.0,3.1,46.7,53.6,45.7
+Out-of-pocket share (%),48,4.1 (Rwanda),71.9 (Nigeria),67.8,17.5,41.2,25.1,47.1
+SDG3-PI (0–100),48,88.36 (Seychelles),16.33 (Central African Republic),72.0,5.4,39.1,53.3,38.3

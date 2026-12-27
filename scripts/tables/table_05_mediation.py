@@ -28,13 +28,13 @@ def build(R):
     keep = [("path a12", "a₁₂  X₂ → M₁"), ("path a22", "a₂₂  X₂ → M₂"), ("path a11", "a₁₁  X₁ → M₁"),
             ("path b1", "b₁  M₁ → Y"), ("path b2", "b₂  M₂ → Y"), ("path d21", "d₂₁  M₁ → M₂"),
             ("IE₁ livelihood pathway", "IE₁ livelihood pathway (a₁₁b₁ + a₁₁d₂₁b₂)"),
-            ("IE₂ burden pathway", "IE₂ burden pathway (a₂₂b₂)"), ("Contrast IE₁ − IE₂", "Contrast IE₁ − IE₂"),
-            ("X₂ total indirect", "X₂ total indirect effect"), ("X₂ direct (c′₂)", "X₂ direct effect (c′₂)"),
-            ("X₂ total effect", "X₂ total effect"), ("X₁ total effect", "X₁ total effect")]
-    t4 = pd.DataFrame([{"Path or effect": lab, "Estimate": _f(b.loc[k, "Estimate"], 3), "95% bias-corrected CI": _ci(b.loc[k, "CI low"], b.loc[k, "CI high"]),
+            ("IE₂ capacity pathway", "IE₂ capacity pathway (a₂₂b₂)"), ("Contrast IE₁ − IE₂", "Contrast IE₁ − IE₂"),
+            ("X₂ total indirect association", "X₂ total indirect association"), ("X₂ direct association (c′₂)", "X₂ direct association (c′₂)"),
+            ("X₂ total association", "X₂ total association"), ("X₁ total association", "X₁ total association")]
+    t4 = pd.DataFrame([{"Path or association": lab, "Estimate": _f(b.loc[k, "Estimate"], 3), "95% bias-corrected CI": _ci(b.loc[k, "CI low"], b.loc[k, "CI high"]),
                         "CI excludes 0": b.loc[k, "CI excludes 0"]} for k, lab in keep])
-    return ("Table 5", "Serial–parallel mediation of environmental risk through poverty and health-system pressure (standardised estimates)",
-               t4, "Note: Controls Z = ln GDP per capita, governance and female schooling in every equation. Intervals from 5,000 bootstrap resamples of countries (250 per imputation). Full set of indirect effects in Table S25.", False)
+    return ("Table 5", "Serial–parallel mediation of environmental risk through poverty and health-system capacity (standardised associations)",
+               t4, "Note: M₂ is the natural logarithm of physicians, nurses and midwives per 10,000 population, a measure of health-system capacity that contains no SDG 3 outcome. Controls Z = ln GDP per capita, governance and female schooling in every equation. Intervals from 5,000 bootstrap resamples of countries (250 per imputation). Estimates are cross-sectional associations, not causal effects. Full set of indirect associations in Table S25; the original specification with CMNN DALYs per health worker is reported for transparency in Table S28.", False)
 
 
 def main():

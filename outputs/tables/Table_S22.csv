@@ -1,0 +1,15 @@
+﻿Variable,(S1) X₁ = ND-GAIN exposure only,(S2) ND-GAIN components entered separately,(S3) X₁ = temperature anomaly,(S4) Outcome = ln SDG3-PI
+M₁ Poverty,−0.108 (0.118),−0.053 (0.124),−0.115 (0.125),−0.153 (0.114)
+X₂ Environmental deprivation,−0.563*** (0.173),−0.553*** (0.174),−0.596*** (0.156),−0.575*** (0.156)
+X₁ ND-GAIN exposure,0.068 (0.085),,,
+ND-GAIN exposure,,0.105 (0.099),,
+ND-GAIN sensitivity,,0.138 (0.094),,
+ND-GAIN capacity deficit,,−0.162 (0.108),,
+X₁ Temperature anomaly,,,−0.039 (0.105),
+X₁ Climate vulnerability (ND-GAIN),,,,0.038 (0.097)
+ln health expenditure pc,−0.030 (0.145),−0.061 (0.143),−0.047 (0.167),−0.151 (0.188)
+Urban share,−0.219* (0.116),−0.172 (0.119),−0.228** (0.112),−0.216* (0.128)
+ln GDP pc,−0.260 (0.224),−0.203 (0.202),−0.276 (0.232),−0.291 (0.236)
+Governance,0.445*** (0.083),0.463*** (0.089),0.450*** (0.089),0.486*** (0.106)
+Female schooling,0.263* (0.138),0.212 (0.143),0.237 (0.171),0.275* (0.149)
+Adjusted R²,0.802,0.806,0.798,0.703

@@ -46,7 +46,7 @@ def fig_architecture(path):
         "ND-GAIN · OECD SIGI\nAfrobarometer · DHS\nEPR · V-Dem · HIEF\nWellcome Global Monitor\nAncestral-traits data",
         size=fs - 0.6, color=MUT, ls=1.35)
     stages = [
-        ("INGEST &\nSCREEN", "#E4EBF3", "#3f5f80", "72 fields mapped to\n13 constructs\nrule-based screening\nexclusion of circular\nfields (GII, HDI)"),
+        ("INGEST &\nSCREEN", "#E4EBF3", "#3f5f80", "72 fields mapped to\n13 constructs\nschema rules S1–S4\nAPI cross-check and\nreference years"),
         ("HARMONISE", "#E4EBF3", "#3f5f80", "counts → rates\norientation\nstructural zeros\nsubstitution of\nsparse series"),
         ("IMPUTE", "#E4EBF3", "#3f5f80", "chained equations\nm = 20 posterior\ndraws\nRubin's rules\ndownstream"),
         ("INDEX\nENGINE", "#FBF1DC", "#9a7426", "fixed goalposts\nlog rule\nPCA weights +\nsign rule\ngeometric mean"),
@@ -65,21 +65,21 @@ def fig_architecture(path):
     arrow((xa - gap, 40), (xa, 40))
     box(xa, 20, 100 - xa - 1, 33, "#E6F0E3", "#4f7a45")
     txt(xa + (99 - xa) / 2, 50.6, "ANALYTIC MODULES", size=fs + 0.6, weight="bold", color="#4f7a45")
-    mods = ["Nested inequality (Gini, Theil)", "Spatial: Moran's I, LISA", "Typology: k-means + gap", "Regression: pooled HC3",
-            "Mediation: MI × bootstrap", "Health Belief Model test"]
+    mods = ["Nested inequality (Gini, Theil)", "Spatial: Moran's I, LISA", "Typology: k-means + gap", "Regression: HC3, ridge, EN",
+            "Mediation: MI × bootstrap", "HBM extension (ecological)"]
     for j, m in enumerate(mods):
         yy = 46.6 - j * 4.3
         box(xa + 1.2, yy - 1.6, 99 - xa - 3.4, 3.2, "white", "#4f7a45", lw=0.6)
         txt(xa + (99 - xa) / 2 - 0.5, yy, m, size=fs - 0.4)
     # QA lane
     box(20.5, 20, 4 * w + 3 * gap, 5.0, "#EFE7F5", "#6a3d8f")
-    txt(20.5 + (4 * w + 3 * gap) / 2, 22.5, "QUALITY ASSURANCE & PROVENANCE\ndecision log · source appraisal · validation "
-        "correlations · robustness of weights and aggregation", size=fs - 0.6, color="#6a3d8f", weight="bold")
+    txt(20.5 + (4 * w + 3 * gap) / 2, 22.5, "QUALITY ASSURANCE, PROVENANCE & METADATA\ndecision log · schema report · data dictionary with reference "
+        "years · source appraisal · robustness checks", size=fs - 0.6, color="#6a3d8f", weight="bold")
     # outputs
     box(1, 2.5, 98, 13.5, "#FFFFFF", "#1d1d1f", lw=1.0)
     txt(50, 13.6, "REPRODUCIBILITY LAYER AND OUTPUTS", size=fs + 0.6, weight="bold")
-    outs = [("Cached results", "one run → all scripts"), ("36 table scripts", "CSV + editable Word"),
-            ("17 figure scripts", "600-dpi images"), ("results.json", "numbers quoted in text"), ("Open repository", "MIT licence, fixed seeds")]
+    outs = [("Cached results", "one run → all scripts"), ("49 table scripts", "CSV + editable Word"),
+            ("17 figure scripts", "600-dpi images"), ("Unit tests", "pytest suite + coverage"), ("Open repository", "results.json, fixed seeds")]
     for k, (a, b) in enumerate(outs):
         xx = 3 + k * 19.2
         box(xx, 4.0, 17.6, 7.4, "#F7F7F7", "#7A7A7A", lw=0.6)

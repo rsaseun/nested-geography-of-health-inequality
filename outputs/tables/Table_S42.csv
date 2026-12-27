@@ -1,0 +1,19 @@
+﻿Section,Item,Checklist item,Where reported
+Objectives and funding,1,"Define the indicators, populations and time periods for which estimates were made","Sections 1, 2.2; Table 2"
+,2,List the funding sources for the work,Funding statement
+Data inputs,3,Describe how the data were identified and how the data were accessed,"Section 2.3; Tables S1, S3, S41"
+,4,Specify the inclusion and exclusion criteria; identify all ad hoc exclusions,Section 2.3; Table S2
+,5,Provide information on all included data sources and their main characteristics,"Tables S3, S35, S36, S41"
+,6,Identify and describe any categories of input data that have potentially important biases,"Sections 3.1, 4.1, 4.7; Table S3"
+,7,Describe and give sources for any other data inputs,Table S3; data dictionary in the repository
+,8,Provide all data inputs in a file format from which data can be efficiently extracted,Data availability; repository data/
+Data analysis,9,Provide a conceptual overview of the data analysis method,Sections 2.1-2.2; Figs. 1-2
+,10,"Provide a detailed description of all steps of the analysis, including mathematical formulae",Sections 2.3-2.6; Eqs. (1)-(2); Tables S4-S7
+,11,Describe how candidate models were evaluated and how the final model(s) were selected,"Sections 2.6, 3.5; Tables S19, S32-S34"
+,12,Provide the results of an evaluation of model performance and of relevant sensitivity analyses,"Sections 3.2, 3.5, 3.7; Tables S9, S21-S24, S28-S29, S37-S40"
+,13,Describe methods for calculating uncertainty of the estimates,"Sections 2.4, 2.6 (Rubin's rules; nested bootstrap)"
+,14,State how analytic or statistical source code used to generate estimates can be accessed,Data availability
+Results and discussion,15,Provide published estimates in a file format from which data can be efficiently extracted,"Repository outputs/ (CSV, results.json)"
+,16,Report a quantitative measure of the uncertainty of the estimates,"Tables 4-5; Fig. 3b; Tables S9, S25"
+,17,Interpret results in light of existing evidence,Section 4
+,18,Discuss limitations of the estimates,Section 4.7

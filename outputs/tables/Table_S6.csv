@@ -1,0 +1,15 @@
+﻿Dimension,Indicator,PC1 loading,Variance explained by PC1,Rule applied,Weight used,Entropy weight (robustness)
+Maternal health,Maternal mortality ratio,0.496,63.8%,PCA (squared PC1 loadings),0.246,0.302
+Maternal health,Skilled birth attendance,0.543,63.8%,PCA (squared PC1 loadings),0.295,0.247
+Maternal health,Adolescent birth rate,0.459,63.8%,PCA (squared PC1 loadings),0.210,0.240
+Maternal health,FP demand satisfied (modern),0.499,63.8%,PCA (squared PC1 loadings),0.249,0.212
+Child health,Under-5 mortality,0.609,60.2%,PCA (squared PC1 loadings),0.370,0.356
+Child health,Neonatal mortality,0.559,60.2%,PCA (squared PC1 loadings),0.313,0.226
+Child health,DTP3 coverage,0.379,60.2%,PCA (squared PC1 loadings),0.144,0.195
+Child health,Stunting,0.416,60.2%,PCA (squared PC1 loadings),0.173,0.223
+Communicable disease,HIV incidence,−0.429,53.5%,Equal (PC1 loadings of mixed sign),0.250,0.112
+Communicable disease,TB incidence,−0.087,53.5%,Equal (PC1 loadings of mixed sign),0.250,0.194
+Communicable disease,Malaria incidence,0.649,53.5%,Equal (PC1 loadings of mixed sign),0.250,0.432
+Communicable disease,Malaria mortality,0.622,53.5%,Equal (PC1 loadings of mixed sign),0.250,0.262
+UHC,UHC service coverage index,0.707,73.2%,PCA (squared PC1 loadings),0.500,0.494
+UHC,Out-of-pocket share,0.707,73.2%,PCA (squared PC1 loadings),0.500,0.506

@@ -24,7 +24,7 @@ def build(R):
     """Return (label, title, DataFrame, note, landscape) for Table S25."""
     M = R["M"]
     bb = M["base"]
-    return ("Table S25", "All path coefficients and indirect, direct and total effects of the mediation system",
+    return ("Table S25", "All path coefficients and indirect, direct and total associations of the mediation system",
                 pd.DataFrame({"Effect": bb.Effect, "Estimate": bb.Estimate.map(lambda x: _f(x, 3)), "95% BC CI": [_ci(a, b_) for a, b_ in zip(bb["CI low"], bb["CI high"])],
                               "CI excludes 0": bb["CI excludes 0"]}), "", False)
 

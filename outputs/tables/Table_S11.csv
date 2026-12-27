@@ -1,0 +1,18 @@
+﻿Check,Value
+"corr(X₁ ND-GAIN composite, CHRI composite)",0.515
+"corr(ND-GAIN exposure, CHRI exposure)",−0.050
+"corr(ND-GAIN sensitivity, CHRI sensitivity)",0.360
+"corr(ND-GAIN capacity deficit, CHRI capacity)",−0.487
+"corr(X₁ ND-GAIN composite, ln GDP pc)",−0.569
+"corr(X₁ ND-GAIN composite, SDG3-PI)",−0.302
+"corr(X₁ observed hazard, ND-GAIN composite)",0.434
+"corr(X₁ observed hazard, SDG3-PI)",−0.261
+"corr(CHRI composite, SDG3-PI)",−0.758
+"corr(tree-cover loss, X₂)",−0.050
+"corr(tree-cover loss, SDG3-PI)",0.053
+"corr(X₂, X₂ extended)",0.999
+"corr(X₂, ln unsafe-WASH deaths)",0.679
+"corr(poverty, undernourishment)",0.523
+"corr(C-A, SIGI) [observed values]",0.745
+"corr(DHS health decisions, SDG 5.6.1) [observed values]",0.976
+"corr(religiosity, vaccine confidence)",−0.105

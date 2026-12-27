@@ -1,0 +1,4 @@
+﻿Specification,n,β X₂,p X₂,β governance,β data age,p data age,Adj. R²
+"Model (2), all countries",48,-0.584,0.000,0.451,–,–,0.800
+Model (2) + mean age of survey-based inputs,48,-0.597,0.000,0.488,0.084,0.261,0.801
+"Model (2), excluding countries with any survey input before 2015",27,-0.520,0.017,0.466,–,–,0.756

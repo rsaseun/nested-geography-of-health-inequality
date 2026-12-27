@@ -28,6 +28,26 @@ def load_results(force=False):
     return R
 
 
+REV_CACHE = OUT / "cache" / "revision.pkl"
+TEST_REPORT = OUT / "test_report.json"
+
+
+def load_revision(force=False):
+    """Analyses added in version 1.2.0 (collinearity, regularisation, reference years, imputation diagnostics, MNAR,
+    measurement agreement, temporal sensitivity, extensibility); cached in outputs/cache/revision.pkl."""
+    import json
+    from sdg3_nested_geography import revision as rv
+    if REV_CACHE.exists() and not force:
+        with open(REV_CACHE, "rb") as fh:
+            REV = pickle.load(fh)
+    else:
+        REV = rv.run_all(load_results(), ROOT / "data")
+        with open(REV_CACHE, "wb") as fh:
+            pickle.dump(REV, fh)
+    tests = json.load(open(TEST_REPORT)) if TEST_REPORT.exists() else None
+    return REV, tests
+
+
 def save_table(tbl):
     """Write one table as CSV and as a Word file (black text, horizontal rules only)."""
     label, title, df, note, landscape = tbl

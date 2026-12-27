@@ -1,0 +1,19 @@
+﻿Variable,Issue found,Action taken
+Sample,Djibouti listed; the World Bank classifies it outside Sub-Saharan Africa,Excluded; n = 48
+WATER_B,"Column holds 'at least basic' drinking water (safely managed missing for many countries); corrected values verified (Equatorial Guinea 65.1%, São Tomé and Príncipe 86.3%)",Used as the water indicator
+TREELOSS,"Cumulative tree-cover loss 2000–2025, % of 2000 cover (0.8–38.6)",Tested as land degradation (robustness)
+"TEMPANOM, SPEI",Recent annual temperature anomaly in °C (0.8–1.8) and drought index,Combined into an observed-hazard alternative for X₁
+MAL_INC,"Blank for Lesotho, Mauritius and Seychelles (non-endemic)",Set to 0 (structural zero)
+WASH_DEATHS,"Absolute number of deaths, not a rate","Converted to deaths per 100,000; validation of X₂ only"
+POV_A / POV,Duplicate poverty columns,POV used; gaps filled from POV_A
+POU_A / POU_B,Duplicate undernourishment columns (identical),POU_A used
+FINHARD,"SDG 3.8.2, 2024 definition",Descriptive only
+FSCH_A,Labelled mean years of schooling but values match school-life expectancy,FSCH (UNDP mean years) used
+FLFP_A / FLFP,Duplicate labour-force columns,FLFP used
+"GII, HDI","Contain maternal mortality, adolescent births or life expectancy (circular with SDG3-PI)",Excluded
+"GOVEFF, POLSTAB, CORRUPT",WGI estimate scale (−2.5 to +2.5),Combined by principal components
+HEPC,"Current US$, not PPP",Logged
+ND-GAIN components,Adaptive capacity scored as a deficit; South Sudan blank,"X₁ = mean(exposure, sensitivity, capacity deficit); South Sudan imputed"
+CHRI components,Banded 0–100; sensitivity embeds health status,CHRI = E + S − AC; robustness only
+C-A gender indicators,"SIGI 2023 (n = 39), DHS health decisions (n = 38), SDG 5.6.1 (n = 38), child marriage (n = 43)",Gaps multiply imputed
+All indicators,Most recent available value per country; reference years not recorded,Analysed as a latest-available-value cross-section

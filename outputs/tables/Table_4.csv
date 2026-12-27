@@ -1,0 +1,18 @@
+﻿Variable,(1) Core equation,(2) + structural controls Z,(3) X₁ = observed hazard,(4) X₁ = CHRI,(5) + tree-cover loss,(6) + cultural constructs
+M₁ Poverty,0.065 (0.109),−0.095 (0.116),−0.105 (0.140),−0.102 (0.121),−0.093 (0.118),−0.143 (0.130)
+X₂ Environmental deprivation,−0.914*** (0.127),−0.584*** (0.158),−0.593*** (0.158),−0.576*** (0.151),−0.596*** (0.166),−0.474*** (0.166)
+X₁ Climate vulnerability (ND-GAIN),0.027 (0.103),0.059 (0.081),,,0.042 (0.093),0.074 (0.089)
+X₁ Observed hazard (temperature + drought),,,0.002 (0.105),,,
+X₁ Climate vulnerability (CHRI),,,,−0.089 (0.170),,
+Tree-cover loss 2000–2025,,,,,−0.041 (0.088),
+ln health expenditure pc,0.101 (0.124),−0.026 (0.148),−0.028 (0.153),−0.043 (0.156),−0.048 (0.169),−0.024 (0.130)
+Urban share,−0.283** (0.114),−0.223** (0.113),−0.224** (0.111),−0.220** (0.112),−0.231** (0.116),−0.184 (0.149)
+ln GDP pc,,−0.258 (0.227),−0.293 (0.225),−0.278 (0.238),−0.256 (0.232),−0.161 (0.245)
+Governance,,0.451*** (0.086),0.449*** (0.090),0.433*** (0.096),0.456*** (0.091),0.190 (0.171)
+Female schooling,,0.279* (0.143),0.267* (0.149),0.208 (0.197),0.279* (0.146),0.210 (0.179)
+C-A Restrictive gender norms,,,,,,−0.285 (0.194)
+C-B Social cohesion & trust,,,,,,0.101 (0.122)
+C-C Health-cultural orientation,,,,,,0.091 (0.141)
+C-D Cultural-ecological practice,,,,,,0.098 (0.155)
+Adjusted R²,0.686,0.800,0.797,0.799,0.796,0.825
+n,48,48,48,48,48,48

@@ -1,0 +1,6 @@
+﻿Rule,Check,Cells or items checked,Failures,Detail,Action
+S1,Declared fields present,56,0,,Run continues
+S1,Country set equals the declared sample,48,0,,Run continues
+S2,Numeric after coercion,2630,0,,None needed
+S3,Values inside logical bounds,2630,0,,None needed
+S4,Missing countries within declared maximum,56,0,,None needed

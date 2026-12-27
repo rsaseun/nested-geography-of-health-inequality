@@ -1,0 +1,19 @@
+﻿Source,Status,Limitation identified,Decision
+World Bank WDI,"Available, authentic",Largely republishes other agencies' series,Retained; original producer cited
+World Bank CCKP / CHRI,"Available, authentic","CHRI reported as period snapshots, not annual",Robustness for X₁ only
+WHO GHO,"Available, authentic",UHC index revised in 2025; workforce data sparse,Latest revision used
+UN SDG Global Database,"Available, authentic",Aggregator,Cross-checking only
+UNICEF,"Available, authentic","Skilled birth attendance survey-based, irregular",Latest available survey value
+IHME GBD 2023,"Available, authentic",Modelled; revised each round,Single vintage
+WHO/UNICEF JMP,"Available, authentic",'Safely managed' water missing for many countries,'At least basic' water used
+FAO,"Available, authentic",Three-year averages,Undernourishment as validation of M₁
+UNDP HDR,"Available, authentic",GII embeds MMR and adolescent births (circular with Y),GII removed; female schooling retained
+ND-GAIN,"Available, authentic",Adaptive capacity reported as deficit,Composite of three components
+OECD SIGI,"Available, authentic",Five editions; 2023 edition covers 39 of 48,2023 values; gaps imputed
+Afrobarometer,"Available, authentic",Not all 48 countries surveyed,Latest round; gaps imputed and flagged
+EPR Core; V-Dem,"Available, authentic",Expert-coded,Retained
+HIEF,"Available, authentic",Ends 2013,2013 value
+Wellcome Global Monitor,"Available, authentic",Vaccine items 2018 only,2018 values
+Giuliano & Nunn ancestral data,"Available, authentic",Time-invariant; ethnic mapping uncertainty,Cross-sectional use only
+DHS; UNFPA SDG 5.6.1,"Available, authentic",DHS countries only; irregular,Gaps imputed
+Waste management; hospital beds,Largely unavailable,Sparse,Dropped

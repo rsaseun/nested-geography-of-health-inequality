@@ -1,0 +1,7 @@
+﻿Comparison,r,Spearman ρ,Largest rank shift
+X₂ without ambient PM2.5 (household WASH and fuel only),0.994,0.988,7
+Governance: government effectiveness only,0.942,0.922,15
+C-A: SIGI only,0.714,0.745,22
+C-C: vaccine confidence only,0.983,0.984,7
+X₁: ND-GAIN composite vs CHRI composite,0.515,0.477,37
+X₁: ND-GAIN exposure vs CHRI exposure,-0.050,-0.081,41

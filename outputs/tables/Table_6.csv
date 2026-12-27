@@ -1,0 +1,12 @@
+﻿Criterion,Method,Result,Where reported
+Data completeness and provenance,"Cell-level status of 2,496 analysis cells","97.7% observed, 3 structural zeros, 54 imputed (2.2%)",Section 3.1; Fig. 3a
+Schema validation (ingestion),"Rules S1-S4: structure, type, logical range, coverage of 56 declared fields",S1 and S2 passed; S3 0 out-of-range values; S4 0 fields above the missing-data limit,Section 3.7; Table S41
+Cross-validation against custodian API,Workbook values compared with the World Bank Indicators API for 16 indicators,582 of 760 cells (76.6%) matched a published value; reference year assigned to each matched cell,Section 3.1; Tables S35-S36
+Imputation diagnostics,Gelman-Rubin R-hat across 20 chains; logical-bound checks; delta-adjusted MNAR scenarios,R-hat < 1.1 for 13 of 17 imputed variables (max 1.15); doubling iterations changed β X₂ from -0.584 to -0.588; 119 of 960 imputed values outside bounds (clipping left model (2) unchanged and moved β X₂ in model (6) from -0.474 to -0.436); MNAR scenarios moved β X₂ within -0.605 to -0.573,Section 3.1; Tables S37-S38
+Index robustness,Three alternative weightings and aggregations,ρ ≥ 0.990; largest rank shift 7,Section 3.2; Table S9
+Internal validity,"Collinearity diagnostics, regularised and parsimonious models, alternative composites",Max VIF 7.2; condition number ≤ 9.0; X₂ and governance retained in every elastic-net fit,"Section 3.5; Tables S32-S34, S39"
+Software testing,Unit and integration tests (pytest) with line coverage,27 of 27 tests passed; 60% line coverage of the analysis library,Repository tests/
+Error handling,"Structural failures raise SchemaError and stop the run; value problems are logged, not silently changed","Four injected faults (duplicate country, missing field, out-of-range and non-numeric values) detected by tests",Repository tests/
+Extensibility,Add MCV1 to the child-health dimension through configuration only,"5 configuration entries, no analysis code changed; ρ = 0.993 with the main index (largest rank shift 5)",Section 3.7
+Reproducibility,Clean-copy rerun compared with the original outputs,"All tables, figures and quoted numbers regenerated identically",Section 3.7
+Usability with decision-makers,Not assessed in this study,Planned (think-aloud testing with ministry analysts),Section 4.7

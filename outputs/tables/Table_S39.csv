@@ -1,0 +1,7 @@
+﻿Construct,Indicators,r (PCA vs equal-weight z-mean),Spearman ρ,Largest rank shift,"Lowest r, leaving one indicator out"
+X₂ Environmental deprivation,4,0.975,0.968,12,0.915
+Z Governance,3,1.000,0.999,2,0.968
+C-A Restrictive gender norms,4,0.999,0.997,3,0.977
+C-B Social cohesion & trust,4,0.959,0.965,10,0.859
+C-C Health-cultural orientation,2,1.000,1.000,0,nan
+C-D Cultural-ecological practice,2,1.000,1.000,0,nan

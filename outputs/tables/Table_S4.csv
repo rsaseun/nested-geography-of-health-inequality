@@ -1,0 +1,15 @@
+﻿Dimension,Indicator,Unit,Direction,n,Range,Max/min,Skewness,Logged
+Maternal health,Maternal mortality ratio,"per 100,000 live births",−,48,3.00–993.00,331.0,1.21,Yes
+Maternal health,Skilled birth attendance,%,+,48,32.00–100.00,3.1,−0.73,No
+Maternal health,Adolescent birth rate,"per 1,000 women 15–19",−,48,20.80–184.40,8.9,0.23,No
+Maternal health,FP demand satisfied (modern),%,+,47,2.10–84.80,40.4,−0.04,No
+Child health,Under-5 mortality,"per 1,000 live births",−,48,11.10–115.60,10.4,0.41,Yes
+Child health,Neonatal mortality,"per 1,000 live births",−,48,6.40–39.50,6.2,−0.14,No
+Child health,DTP3 coverage,%,+,48,46.00–99.00,2.2,−0.78,No
+Child health,Stunting,% under-5,−,48,7.20–56.50,7.8,0.56,No
+Communicable disease,HIV incidence,"per 1,000 uninfected",−,48,0.01–2.40,240.0,1.74,Yes
+Communicable disease,TB incidence,"per 100,000",−,48,13.00–548.00,42.2,0.77,Yes
+Communicable disease,Malaria incidence,"per 1,000 at risk",−,48,0.00–354.25,∞ (zeros),−0.09,Yes
+Communicable disease,Malaria mortality,"per 100,000",−,48,0.00–131.15,∞ (zeros),0.56,Yes
+UHC,UHC service coverage index,index 0–100,+,48,26.00–80.00,3.1,0.59,No
+UHC,Out-of-pocket share,% of CHE,−,48,4.10–71.90,17.5,0.08,No

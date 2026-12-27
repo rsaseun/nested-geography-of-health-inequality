@@ -62,20 +62,20 @@ def fig1_framework(path):
     box(19, 64.0, 62, 8.2, "ins")
     txt(50, 69.9, "INSTITUTIONAL CAPACITY AND DEVELOPMENT INEQUALITY  (Z)", size=fs + 0.8, weight="bold")
     txt(50, 66.5, "Government effectiveness · control of corruption · political stability · GDP per capita\n"
-        "health expenditure per capita · health-worker density · urbanisation · female schooling", color=MUT)
+        "health expenditure per capita · urbanisation · female schooling", color=MUT)
     arrow((32, 64.0), (32, 56.6), color=GR, lw=0.8); arrow((68, 64.0), (68, 56.6), color=GR, lw=0.8)
     txt(50, 62.6, "conditions all paths (controls)", size=fs - 0.4, color=GR, style="italic")
     lx, ly = 2.0, 73.0
     txt(lx, ly, "Legend", weight="bold", ha="left")
-    for i, (c, ls, lw, s) in enumerate([(P1, "-", 1.4, "Pathway 1: livelihood route"), (P2, "-", 1.4, "Pathway 2: burden route"),
+    for i, (c, ls, lw, s) in enumerate([(P1, "-", 1.4, "Pathway 1: livelihood route"), (P2, "-", 1.4, "Pathway 2: capacity route"),
                                         (GR, "-", 0.9, "Cross-paths / controls"), (CU, (0, (4, 2)), 1.1, "Cultural moderation"),
-                                        (HB, (0, (4, 2)), 1.1, "Health-belief appraisal"), (INK, (0, (1, 1.6)), 1.0, "Direct effect / feedback")]):
+                                        (HB, (0, (4, 2)), 1.1, "Uptake barriers (HBM)"), (INK, (0, (1, 1.6)), 1.0, "Direct association / feedback")]):
         yy = ly - 1.75 * (i + 1)
         ax.plot([lx, lx + 3.2], [yy, yy], color=c, ls=ls, lw=lw, zorder=6)
         txt(lx + 3.8, yy, s, size=fs - 0.4, ha="left")
-    txt(82.6, 73.0, "Theoretical anchors", weight="bold", ha="left")
+    txt(82.6, 73.0, "Sensitising frameworks", weight="bold", ha="left")
     txt(82.6, 67.6, "Political ecology of health\nSocial determinants of health\nRelational geography of place\n"
-        "PEN-3 cultural model\nHealth Belief Model\nThree delays model", size=fs - 0.4, ha="left", color=MUT, ls=1.3)
+        "PEN-3 cultural model\nHealth Belief Model\n(guide variable choice;\nnot tested on individuals)", size=fs - 0.4, ha="left", color=MUT, ls=1.3)
     for cx, s, col in [(15, "ENVIRONMENTAL RISK  (X)", F["env"][1]), (50, "SOCIAL STRATIFICATION  (M)", F["str"][1]),
                        (85, "UNEVEN SDG 3 ACHIEVEMENT  (Y)", F["out"][1])]:
         txt(cx, 60.6, s, size=fs + 0.8, weight="bold", color=col)
@@ -85,8 +85,8 @@ def fig1_framework(path):
     txt(15, 34.0, "Unsafe water and sanitation\npolluting cooking fuels · ambient PM2.5\nJMP · WHO · GBD", color=MUT)
     box(38, 44.2, 24, 12.0, "str"); txt(50, 53.6, "M₁  Poverty", size=fs + 0.6, weight="bold")
     txt(50, 48.6, "Extreme poverty headcount\n($3.00/day, 2021 PPP)\nlivelihood disruption · food insecurity", color=MUT)
-    box(38, 29.6, 24, 12.0, "str"); txt(50, 39.0, "M₂  Health-system pressure", size=fs + 0.6, weight="bold")
-    txt(50, 34.0, "CMNN DALYs per health worker\nburden relative to capacity\nGBD · WHO NHWA", color=MUT)
+    box(38, 29.6, 24, 12.0, "str"); txt(50, 39.0, "M₂  Health-system capacity", size=fs + 0.6, weight="bold")
+    txt(50, 34.0, "Physicians, nurses and midwives\nper 10,000 (ln); no SDG 3 outcome\nWHO NHWA · WDI", color=MUT)
     box(73, 29.6, 24, 26.6, "out", lw=1.0); txt(85, 53.6, "SDG 3 Performance Index", size=fs + 0.6, weight="bold")
     txt(85, 51.2, "(SDG3-PI, 0–100; distance to 2030)", color=MUT)
     for i, dname in enumerate(["Maternal health", "Child health", "Communicable disease", "Universal health coverage"]):
@@ -100,7 +100,7 @@ def fig1_framework(path):
     arrow((27, 46.0), (38, 39.8), color=GR, lw=0.8); arrow((27, 39.8), (38, 46.0), color=GR, lw=0.8)
     lab(29.4, 43.6, "a₂₁", GR, size=fs - 0.4); lab(29.4, 41.0, "a₁₂", GR, size=fs - 0.4)
     arrow((50, 44.2), (50, 41.6), color=P1, lw=1.3); lab(52.2, 42.9, "d₂₁", P1)
-    arrow((15, 56.2), (85, 56.2), color=INK, lw=0.9, ls=(0, (1, 1.6)), rad=-0.07); lab(50, 58.6, "c′₁, c′₂  direct effects", INK, size=fs - 0.4)
+    arrow((15, 56.2), (85, 56.2), color=INK, lw=0.9, ls=(0, (1, 1.6)), rad=-0.07); lab(50, 58.6, "c′₁, c′₂  direct associations", INK, size=fs - 0.4)
     arrow((73, 54.0), (62, 54.0), color=INK, lw=0.9, ls=(0, (1, 1.6)), rad=0.45); txt(67.5, 57.0, "feedback", size=fs - 0.6, style="italic")
     # cultural mediation layer (C) and the Health Belief Model box
     box(3, 3.0, 66.5, 18.6, "cul", lw=1.0)
@@ -116,11 +116,11 @@ def fig1_framework(path):
         txt(xx + cw / 2, 14.4, h.replace("  ", "\n", 1) if len(h) > 24 else h, size=fs - 0.2, weight="bold", color=CU)
         txt(xx + cw / 2, 8.6, b, size=fs - 0.5, color=MUT, ls=1.25)
     box(73.0, 3.0, 24.0, 18.6, "hbm", lw=1.0)
-    txt(84.75, 19.4, "HEALTH BELIEF MODEL", size=fs + 0.6, weight="bold", color=HB)
-    txt(84.75, 17.2, "individual appraisal of risk and action", size=fs - 0.5, color=HB, style="italic")
-    txt(84.75, 10.6, "Perceived susceptibility\nPerceived severity\nPerceived benefits\nPerceived barriers\n"
-        "Cues to action · self-efficacy", size=fs - 0.3, color=MUT, ls=1.3)
-    txt(84.75, 4.6, "→ care-seeking and uptake\n(immunisation, contraception, birth care)", size=fs - 0.6, color=HB, ls=1.2)
+    txt(84.75, 19.4, "HBM: ECOLOGICAL EXTENSION", size=fs + 0.6, weight="bold", color=HB)
+    txt(84.75, 17.2, "macro-level barriers, not individual appraisal", size=fs - 0.5, color=HB, style="italic")
+    txt(84.75, 10.6, "Country-level proxies:\nvaccine confidence and trust\n(institutional enablers)\nrestrictive gender norms\n"
+        "(normative barriers)", size=fs - 0.3, color=MUT, ls=1.3)
+    txt(84.75, 4.6, "→ uptake (immunisation, contraception,\nbirth care) contrasted with mortality", size=fs - 0.6, color=HB, ls=1.2)
     arrow((69.5, 10.0), (73.0, 10.0), color=HB, lw=1.0, ls=(0, (4, 2)))
     txt(71.25, 13.2, "modifying\nfactors", size=fs - 1.4, color=HB, ls=1.0)
     for xf, yt, m in [(15.0, 29.6, 1), (32.5, 50.2, 2), (68.6, 48.2, 3), (66.0, 35.6, 4)]:
@@ -130,7 +130,7 @@ def fig1_framework(path):
     ax.plot([90.5], [29.6], marker="o", ms=2.6, color=HB, zorder=8)
     for x, n, s, c, yy in [(7.0, 1, "Exposure", CU, 23.4), (21.4, 2, "Buffering (a₁₁)", CU, 23.4),
                            (51.8, 4, "Interpretation (b₂)", CU, 23.4), (71.6, 3, "Conversion (b₁)", CU, 23.4),
-                           (78.6, 5, "Appraisal (uptake)", HB, 26.2)]:
+                           (78.6, 5, "Uptake barriers", HB, 26.2)]:
         badge(x, yy, n, c)
         txt(x + 1.6, yy, s, size=fs - 0.2, color=c, weight="bold", ha="left")
     _save(fig, path)

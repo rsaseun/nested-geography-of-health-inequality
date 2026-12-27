@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Table S28. Robustness of the mediation results to alternative climate and deprivation measures
+Table S28. Robustness of the mediation results to alternative climate, deprivation and mediator measures
 
 Location : Supplementary Material
 Inputs   : cached analysis results (Section 7 mediation)
@@ -27,11 +27,11 @@ def build(R):
     for lab, t in M["alt"].items():
         tt = t.set_index("Effect")
         for k, nm in [("path a22", "a₂₂ X₂ → M₂"), ("path a11", "a₁₁ X₁ → M₁"), ("IE₁ livelihood pathway", "IE₁ livelihood pathway"),
-                      ("IE₂ burden pathway", "IE₂ burden pathway"), ("X₁ total effect", "X₁ total effect"), ("X₂ total effect", "X₂ total effect")]:
+                      ("IE₂ capacity pathway", "IE₂ capacity pathway"), ("X₁ total association", "X₁ total association"), ("X₂ total association", "X₂ total association")]:
             arows.append({"Alternative measure": lab, "Quantity": nm, "Estimate": _f(tt.loc[k, "Estimate"], 3),
                           "95% BC CI": _ci(tt.loc[k, "CI low"], tt.loc[k, "CI high"]), "CI excludes 0": tt.loc[k, "CI excludes 0"]})
-    return ("Table S28", "Robustness of the mediation results to alternative climate and deprivation measures", pd.DataFrame(arows),
-                "Note: Unsafe-WASH deaths are themselves a health burden, so the last variant partly measures the mediator.", False)
+    return ("Table S28", "Robustness of the mediation results to alternative climate, deprivation and mediator measures", pd.DataFrame(arows),
+                "Note: Unsafe-WASH deaths are themselves a health burden. The last variant reproduces the original M₂ (CMNN DALYs per health worker); because CMNN burden overlaps with three SDG3-PI dimensions it is shown for transparency only and is not interpreted.", False)
 
 
 def main():

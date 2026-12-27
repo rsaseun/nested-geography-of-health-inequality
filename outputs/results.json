@@ -1,0 +1,1116 @@
+{
+ "PI_mean": 46.41980084242266,
+ "PI_median": 44.70857954333191,
+ "PI_sd": 18.617204143833806,
+ "PI_min": 16.327512455724996,
+ "PI_min_country": "Central African Republic",
+ "PI_max": 88.36205572167289,
+ "PI_max_country": "Seychelles",
+ "n_halfway": 19,
+ "dim_means": {
+  "Maternal health": 56.36421355530189,
+  "Child health": 56.39369557869463,
+  "Communicable disease": 40.07975107030123,
+  "UHC": 43.69609926745849
+ },
+ "AFE_minus_AFW": 15.043477157393482,
+ "AFE_AFW_p": 0.0037106589543977647,
+ "UHC_gap": 24.138259315055432,
+ "theil_between_WB": {
+  "MMR": 45.114902000512025,
+  "SBA": 9.780858160131531,
+  "ABR": 0.3821215668196456,
+  "FP": 14.104733087529553,
+  "U5MR": 34.44895254814283,
+  "NMR": 35.55763327367217,
+  "DTP3": 1.9474744909162207,
+  "STUNT": 2.9531629581046484,
+  "HIV": 10.93325641932334,
+  "TB": 9.188450033861795,
+  "MAL_INC": 14.579737186200015,
+  "MAL_MORT": 38.38243926556802,
+  "SCI": 0.9705150079550104,
+  "OOP": 37.89746451320874,
+  "SDG3PI": 28.174547885791103
+ },
+ "theil_between_AU": {
+  "MMR": 55.60687554367729,
+  "SBA": 13.433318514235907,
+  "ABR": 7.0533678984745105,
+  "FP": 30.797095373732112,
+  "U5MR": 50.67986576071122,
+  "NMR": 41.808800578230404,
+  "DTP3": 13.619354358670224,
+  "STUNT": 9.019714267198966,
+  "HIV": 63.705878871502485,
+  "TB": 37.0802213418071,
+  "MAL_INC": 32.2495280040579,
+  "MAL_MORT": 64.80100925363179,
+  "SCI": 30.876938772667955,
+  "OOP": 57.22769769667215,
+  "SDG3PI": 34.51884456650667
+ },
+ "gini": {
+  "MMR": 0.37972494866609213,
+  "SBA": 0.16343693934713804,
+  "ABR": 0.20294580482796018,
+  "FP": 0.20967823303853164,
+  "U5MR": 0.2377370156266265,
+  "NMR": 0.1593524728215429,
+  "DTP3": 0.09444061358705534,
+  "STUNT": 0.150866539317185,
+  "HIV": 0.5254681724338495,
+  "TB": 0.2879006348565476,
+  "MAL_INC": 0.2676024699632494,
+  "MAL_MORT": 0.3961666847535599,
+  "SCI": 0.11389572684735008,
+  "OOP": 0.27975848094809397,
+  "SDG3PI": 0.23062816401557765
+ },
+ "benchmarks": {
+  "MMR": "3 of 48 (≤70)",
+  "SBA": "16 of 48 (≥90)",
+  "ABR": "",
+  "FP": "7 of 47 (≥75)",
+  "U5MR": "4 of 48 (≤25)",
+  "NMR": "4 of 48 (≤12)",
+  "DTP3": "15 of 48 (≥90)",
+  "STUNT": "",
+  "HIV": "",
+  "TB": "",
+  "MAL_INC": "",
+  "MAL_MORT": "",
+  "SCI": "",
+  "OOP": "10 of 48 (≤15)",
+  "SDG3PI": ""
+ },
+ "moran": {
+  "SDG3-PI": {
+   "Moran's I": 0.2360783324011292,
+   "p (9,999 permutations)": 0.0033
+  },
+  "Maternal health": {
+   "Moran's I": 0.21020069687858917,
+   "p (9,999 permutations)": 0.0071
+  },
+  "Child health": {
+   "Moran's I": 0.1489802366780964,
+   "p (9,999 permutations)": 0.0263
+  },
+  "Communicable disease": {
+   "Moran's I": 0.15474357094345262,
+   "p (9,999 permutations)": 0.0256
+  },
+  "UHC": {
+   "Moran's I": 0.4924809954787125,
+   "p (9,999 permutations)": 0.0001
+  },
+  "X₁ climate vulnerability (ND-GAIN)": {
+   "Moran's I": 0.15591392106720253,
+   "p (9,999 permutations)": 0.0272
+  },
+  "X₂ environmental deprivation": {
+   "Moran's I": 0.28102596054872025,
+   "p (9,999 permutations)": 0.0019
+  },
+  "M₁ poverty": {
+   "Moran's I": 0.27869590742589845,
+   "p (9,999 permutations)": 0.0009
+  },
+  "M₂ health-system capacity": {
+   "Moran's I": 0.18715569523551923,
+   "p (9,999 permutations)": 0.01
+  },
+  "Temperature anomaly (°C)": {
+   "Moran's I": 0.7195031497663076,
+   "p (9,999 permutations)": 0.0001
+  },
+  "Tree-cover loss 2000–2025 (%)": {
+   "Moran's I": 0.31333705054692523,
+   "p (9,999 permutations)": 0.0005
+  },
+  "C-A restrictive gender norms": {
+   "Moran's I": 0.378520700195022,
+   "p (9,999 permutations)": 0.0001
+  },
+  "C-B social cohesion": {
+   "Moran's I": 0.3130357153000237,
+   "p (9,999 permutations)": 0.0006
+  },
+  "C-C health-cultural orientation": {
+   "Moran's I": 0.12005252802465192,
+   "p (9,999 permutations)": 0.0568
+  },
+  "C-D cultural-ecological practice": {
+   "Moran's I": 0.21634780987865498,
+   "p (9,999 permutations)": 0.0077
+  }
+ },
+ "lisa": {
+  "High–High": [
+   "Botswana",
+   "Lesotho",
+   "South Africa"
+  ],
+  "Low–Low": [
+   "Cameroon",
+   "Central African Republic",
+   "Chad",
+   "Niger",
+   "Nigeria",
+   "Sierra Leone",
+   "Sudan"
+  ],
+  "Not significant": [
+   "Angola",
+   "Benin",
+   "Burkina Faso",
+   "Burundi",
+   "Cabo Verde",
+   "Comoros",
+   "Congo, Dem. Rep.",
+   "Congo, Rep.",
+   "Côte d'Ivoire",
+   "Equatorial Guinea",
+   "Eritrea",
+   "Eswatini",
+   "Ethiopia",
+   "Gabon",
+   "Gambia, The",
+   "Ghana",
+   "Guinea",
+   "Guinea-Bissau",
+   "Kenya",
+   "Liberia",
+   "Madagascar",
+   "Malawi",
+   "Mali",
+   "Mauritania",
+   "Mauritius",
+   "Mozambique",
+   "Namibia",
+   "Rwanda",
+   "São Tomé and Príncipe",
+   "Senegal",
+   "Seychelles",
+   "Somalia",
+   "South Sudan",
+   "Tanzania",
+   "Togo",
+   "Uganda",
+   "Zambia",
+   "Zimbabwe"
+  ]
+ },
+ "cluster_profiles": {
+  "1": {
+   "n": 8,
+   "SDG3-PI": 77.04947744202036,
+   "X₁ climate vulnerability": 0.459375,
+   "Health-system capacity (ln HW/10k)": 3.9263375264244336,
+   "C-A restrictive gender norms": -2.469250343510189,
+   "C-B social cohesion": 1.644832738890763,
+   "C-C health-cultural orientation": 1.17927844367591,
+   "C-D cultural-ecological practice": -2.0495837419759306
+  },
+  "2": {
+   "n": 19,
+   "SDG3-PI": 49.35185493739257,
+   "X₁ climate vulnerability": 0.47838596491228075,
+   "Health-system capacity (ln HW/10k)": 2.3296055504451187,
+   "C-A restrictive gender norms": -0.405546491045011,
+   "C-B social cohesion": 0.4743178552078648,
+   "C-C health-cultural orientation": 0.664709872988905,
+   "C-D cultural-ecological practice": 0.36080158069537366
+  },
+  "3": {
+   "n": 21,
+   "SDG3-PI": 32.09854176617457,
+   "X₁ climate vulnerability": 0.5234161942037113,
+   "Health-system capacity (ln HW/10k)": 2.1626335876810545,
+   "C-A restrictive gender norms": 1.3075898132350818,
+   "C-B social cohesion": -1.0557476742893108,
+   "C-C health-cultural orientation": -1.0506531017236418,
+   "C-D cultural-ecological practice": 0.45435428107596626
+  }
+ },
+ "members": {
+  "1": "Botswana, Cabo Verde, Eswatini, Mauritius, Namibia, Seychelles, South Africa, São Tomé and Príncipe",
+  "2": "Benin, Burkina Faso, Comoros, Côte d'Ivoire, Ethiopia, Gabon, Gambia, The, Ghana, Kenya, Lesotho, Malawi, Mozambique, Rwanda, Senegal, Sierra Leone, Tanzania, Togo, Zambia, Zimbabwe",
+  "3": "Angola, Burundi, Cameroon, Central African Republic, Chad, Congo, Dem. Rep., Congo, Rep., Equatorial Guinea, Eritrea, Guinea, Guinea-Bissau, Liberia, Madagascar, Mali, Mauritania, Niger, Nigeria, Somalia, South Sudan, Sudan, Uganda"
+ },
+ "m2": {
+  "const": {
+   "beta": -1.942890293094024e-16,
+   "se": 0.07222623692224985,
+   "p": 0.9999999999999979
+  },
+  "M1": {
+   "beta": -0.09472392355744959,
+   "se": 0.11596846956604612,
+   "p": 0.41403999180500395
+  },
+  "X2": {
+   "beta": -0.5839260500843396,
+   "se": 0.15755487972123383,
+   "p": 0.00021068603321992277
+  },
+  "X1": {
+   "beta": 0.058734098025598334,
+   "se": 0.08107848982688894,
+   "p": 0.46882141799705374
+  },
+  "lnHEPC": {
+   "beta": -0.025574919802383127,
+   "se": 0.14809510928431058,
+   "p": 0.86290640497057
+  },
+  "URBAN": {
+   "beta": -0.22318120277004963,
+   "se": 0.11286799219240742,
+   "p": 0.04800041925300545
+  },
+  "lnGDP": {
+   "beta": -0.25812179250172007,
+   "se": 0.22668749004706312,
+   "p": 0.2548458028453173
+  },
+  "GOV": {
+   "beta": 0.4511484687904046,
+   "se": 0.08594603000187657,
+   "p": 1.578624172308225e-07
+  },
+  "FSCH": {
+   "beta": 0.27864924032452365,
+   "se": 0.14320276536120138,
+   "p": 0.05167472938042861
+  }
+ },
+ "m6": {
+  "const": {
+   "beta": -1.942890293094024e-16,
+   "se": 0.07233873918542168,
+   "p": 0.9999999999999979
+  },
+  "M1": {
+   "beta": -0.1425057368144354,
+   "se": 0.13038850402537677,
+   "p": 0.2744345889830408
+  },
+  "X2": {
+   "beta": -0.47440669996579893,
+   "se": 0.16616750018110898,
+   "p": 0.004306375018411524
+  },
+  "X1": {
+   "beta": 0.07421831830259143,
+   "se": 0.08861117252125805,
+   "p": 0.4022770706431785
+  },
+  "lnHEPC": {
+   "beta": -0.024229515875240287,
+   "se": 0.1301153466031311,
+   "p": 0.8522865246292959
+  },
+  "URBAN": {
+   "beta": -0.18352657230933525,
+   "se": 0.14899101116375418,
+   "p": 0.21802838684791398
+  },
+  "lnGDP": {
+   "beta": -0.16050369153578617,
+   "se": 0.24463195189348202,
+   "p": 0.5117604743560034
+  },
+  "GOV": {
+   "beta": 0.1897094184860441,
+   "se": 0.17076704135729778,
+   "p": 0.2666312953877283
+  },
+  "FSCH": {
+   "beta": 0.21024493670798342,
+   "se": 0.17940091574495465,
+   "p": 0.24123461322742687
+  },
+  "C_A": {
+   "beta": -0.28512832399922,
+   "se": 0.19435897180889944,
+   "p": 0.14265146084098446
+  },
+  "C_B": {
+   "beta": 0.10064881200793876,
+   "se": 0.12155917788349845,
+   "p": 0.4076901127936439
+  },
+  "C_C": {
+   "beta": 0.09135916916696514,
+   "se": 0.14107338321626847,
+   "p": 0.5172589989354118
+  },
+  "C_D": {
+   "beta": 0.09777672709525576,
+   "se": 0.15480132114469106,
+   "p": 0.5276354737150825
+  }
+ },
+ "adjR2": {
+  "(1) Core equation": 0.686180197909925,
+  "(2) + structural controls Z": 0.7998491393384791,
+  "(3) X₁ = observed hazard": 0.797268722267009,
+  "(4) X₁ = CHRI": 0.7987069168285732,
+  "(5) + tree-cover loss": 0.7963892645723261,
+  "(6) + cultural constructs": 0.8249678125228138
+ },
+ "dev": {
+  "São Tomé and Príncipe": {
+   "SDG3-PI": 78.07,
+   "GDP pc (PPP)": 6388.0,
+   "Predicted": 49.17,
+   "Residual": 28.9
+  },
+  "Cabo Verde": {
+   "SDG3-PI": 86.04,
+   "GDP pc (PPP)": 12479.0,
+   "Predicted": 57.34,
+   "Residual": 28.7
+  },
+  "Rwanda": {
+   "SDG3-PI": 70.46,
+   "GDP pc (PPP)": 4282.0,
+   "Predicted": 44.29,
+   "Residual": 26.17
+  },
+  "Burundi": {
+   "SDG3-PI": 50.19,
+   "GDP pc (PPP)": 996.0,
+   "Predicted": 26.49,
+   "Residual": 23.69
+  },
+  "Malawi": {
+   "SDG3-PI": 52.0,
+   "GDP pc (PPP)": 1764.0,
+   "Predicted": 33.47,
+   "Residual": 18.53
+  },
+  "Lesotho": {
+   "SDG3-PI": 58.93,
+   "GDP pc (PPP)": 3217.0,
+   "Predicted": 40.8,
+   "Residual": 18.13
+  },
+  "Seychelles": {
+   "SDG3-PI": 88.36,
+   "GDP pc (PPP)": 35927.0,
+   "Predicted": 70.24,
+   "Residual": 18.12
+  },
+  "Kenya": {
+   "SDG3-PI": 64.25,
+   "GDP pc (PPP)": 7564.0,
+   "Predicted": 51.23,
+   "Residual": 13.02
+  },
+  "South Africa": {
+   "SDG3-PI": 73.1,
+   "GDP pc (PPP)": 16319.0,
+   "Predicted": 60.61,
+   "Residual": 12.48
+  },
+  "Botswana": {
+   "SDG3-PI": 75.57,
+   "GDP pc (PPP)": 20799.0,
+   "Predicted": 63.57,
+   "Residual": 12.0
+  },
+  "Eswatini": {
+   "SDG3-PI": 68.59,
+   "GDP pc (PPP)": 12618.0,
+   "Predicted": 57.48,
+   "Residual": 11.11
+  },
+  "Mauritius": {
+   "SDG3-PI": 79.67,
+   "GDP pc (PPP)": 33293.0,
+   "Predicted": 69.31,
+   "Residual": 10.36
+  },
+  "Namibia": {
+   "SDG3-PI": 66.99,
+   "GDP pc (PPP)": 12105.0,
+   "Predicted": 56.97,
+   "Residual": 10.02
+  },
+  "Comoros": {
+   "SDG3-PI": 52.89,
+   "GDP pc (PPP)": 4031.0,
+   "Predicted": 43.55,
+   "Residual": 9.34
+  },
+  "Burkina Faso": {
+   "SDG3-PI": 48.81,
+   "GDP pc (PPP)": 3071.0,
+   "Predicted": 40.23,
+   "Residual": 8.58
+  },
+  "Gambia, The": {
+   "SDG3-PI": 50.29,
+   "GDP pc (PPP)": 3668.0,
+   "Predicted": 42.4,
+   "Residual": 7.88
+  },
+  "Senegal": {
+   "SDG3-PI": 54.63,
+   "GDP pc (PPP)": 5394.0,
+   "Predicted": 47.11,
+   "Residual": 7.53
+  },
+  "Tanzania": {
+   "SDG3-PI": 51.22,
+   "GDP pc (PPP)": 4174.0,
+   "Predicted": 43.98,
+   "Residual": 7.24
+  },
+  "Eritrea": {
+   "SDG3-PI": 41.06,
+   "GDP pc (PPP)": 1821.0,
+   "Predicted": 33.86,
+   "Residual": 7.2
+  },
+  "Sudan": {
+   "SDG3-PI": 42.36,
+   "GDP pc (PPP)": 2389.0,
+   "Predicted": 37.17,
+   "Residual": 5.19
+  },
+  "Zimbabwe": {
+   "SDG3-PI": 57.01,
+   "GDP pc (PPP)": 7998.0,
+   "Predicted": 51.91,
+   "Residual": 5.09
+  },
+  "Zambia": {
+   "SDG3-PI": 48.87,
+   "GDP pc (PPP)": 4379.0,
+   "Predicted": 44.56,
+   "Residual": 4.31
+  },
+  "Ghana": {
+   "SDG3-PI": 55.9,
+   "GDP pc (PPP)": 8609.0,
+   "Predicted": 52.81,
+   "Residual": 3.09
+  },
+  "Uganda": {
+   "SDG3-PI": 46.24,
+   "GDP pc (PPP)": 3922.0,
+   "Predicted": 43.22,
+   "Residual": 3.02
+  },
+  "Madagascar": {
+   "SDG3-PI": 34.49,
+   "GDP pc (PPP)": 2035.0,
+   "Predicted": 35.21,
+   "Residual": -0.72
+  },
+  "Mozambique": {
+   "SDG3-PI": 31.53,
+   "GDP pc (PPP)": 1694.0,
+   "Predicted": 32.97,
+   "Residual": -1.44
+  },
+  "Ethiopia": {
+   "SDG3-PI": 42.99,
+   "GDP pc (PPP)": 4496.0,
+   "Predicted": 44.88,
+   "Residual": -1.89
+  },
+  "Congo, Dem. Rep.": {
+   "SDG3-PI": 32.5,
+   "GDP pc (PPP)": 2031.0,
+   "Predicted": 35.19,
+   "Residual": -2.69
+  },
+  "Mali": {
+   "SDG3-PI": 36.99,
+   "GDP pc (PPP)": 3482.0,
+   "Predicted": 41.77,
+   "Residual": -4.78
+  },
+  "Mauritania": {
+   "SDG3-PI": 47.66,
+   "GDP pc (PPP)": 8742.0,
+   "Predicted": 53.0,
+   "Residual": -5.34
+  },
+  "Benin": {
+   "SDG3-PI": 39.69,
+   "GDP pc (PPP)": 4816.0,
+   "Predicted": 45.72,
+   "Residual": -6.03
+  },
+  "Somalia": {
+   "SDG3-PI": 28.0,
+   "GDP pc (PPP)": 1922.0,
+   "Predicted": 34.52,
+   "Residual": -6.51
+  },
+  "Liberia": {
+   "SDG3-PI": 27.65,
+   "GDP pc (PPP)": 1978.0,
+   "Predicted": 34.87,
+   "Residual": -7.21
+  },
+  "Congo, Rep.": {
+   "SDG3-PI": 40.6,
+   "GDP pc (PPP)": 6551.0,
+   "Predicted": 49.48,
+   "Residual": -8.87
+  },
+  "Côte d'Ivoire": {
+   "SDG3-PI": 43.18,
+   "GDP pc (PPP)": 8161.0,
+   "Predicted": 52.16,
+   "Residual": -8.98
+  },
+  "Togo": {
+   "SDG3-PI": 34.34,
+   "GDP pc (PPP)": 4026.0,
+   "Predicted": 43.54,
+   "Residual": -9.2
+  },
+  "Niger": {
+   "SDG3-PI": 25.93,
+   "GDP pc (PPP)": 2073.0,
+   "Predicted": 35.44,
+   "Residual": -9.51
+  },
+  "Guinea-Bissau": {
+   "SDG3-PI": 30.89,
+   "GDP pc (PPP)": 3313.0,
+   "Predicted": 41.16,
+   "Residual": -10.27
+  },
+  "Sierra Leone": {
+   "SDG3-PI": 31.9,
+   "GDP pc (PPP)": 3733.0,
+   "Predicted": 42.62,
+   "Residual": -10.71
+  },
+  "South Sudan": {
+   "SDG3-PI": 17.91,
+   "GDP pc (PPP)": 1413.0,
+   "Predicted": 30.76,
+   "Residual": -12.85
+  },
+  "Gabon": {
+   "SDG3-PI": 48.81,
+   "GDP pc (PPP)": 25164.0,
+   "Predicted": 65.9,
+   "Residual": -17.09
+  },
+  "Cameroon": {
+   "SDG3-PI": 29.21,
+   "GDP pc (PPP)": 5802.0,
+   "Predicted": 48.0,
+   "Residual": -18.79
+  },
+  "Chad": {
+   "SDG3-PI": 21.73,
+   "GDP pc (PPP)": 3268.0,
+   "Predicted": 40.99,
+   "Residual": -19.26
+  },
+  "Central African Republic": {
+   "SDG3-PI": 16.33,
+   "GDP pc (PPP)": 2113.0,
+   "Predicted": 35.67,
+   "Residual": -19.34
+  },
+  "Angola": {
+   "SDG3-PI": 32.94,
+   "GDP pc (PPP)": 10270.0,
+   "Predicted": 54.96,
+   "Residual": -22.02
+  },
+  "Guinea": {
+   "SDG3-PI": 26.81,
+   "GDP pc (PPP)": 7411.0,
+   "Predicted": 50.98,
+   "Residual": -24.17
+  },
+  "Equatorial Guinea": {
+   "SDG3-PI": 27.53,
+   "GDP pc (PPP)": 19106.0,
+   "Predicted": 62.54,
+   "Residual": -35.01
+  },
+  "Nigeria": {
+   "SDG3-PI": 17.07,
+   "GDP pc (PPP)": 9528.0,
+   "Predicted": 54.05,
+   "Residual": -36.98
+  }
+ },
+ "dev_info": {
+  "slope": 12.201722344639684,
+  "R2": 0.3156413197797615
+ },
+ "mediation": {
+  "X₁ → M₁ → Y (a₁₁·b₁)": {
+   "Estimate": 0.0041,
+   "CI low": -0.0229,
+   "CI high": 0.0759,
+   "CI excludes 0": "No"
+  },
+  "X₁ → M₂ → Y (a₂₁·b₂)": {
+   "Estimate": 0.0219,
+   "CI low": -0.0177,
+   "CI high": 0.134,
+   "CI excludes 0": "No"
+  },
+  "X₁ → M₁ → M₂ → Y (a₁₁·d₂₁·b₂)": {
+   "Estimate": 0.0005,
+   "CI low": -0.0069,
+   "CI high": 0.0252,
+   "CI excludes 0": "No"
+  },
+  "X₂ → M₁ → Y (a₁₂·b₁)": {
+   "Estimate": -0.0192,
+   "CI low": -0.1697,
+   "CI high": 0.1166,
+   "CI excludes 0": "No"
+  },
+  "X₂ → M₂ → Y (a₂₂·b₂)": {
+   "Estimate": -0.0458,
+   "CI low": -0.2022,
+   "CI high": 0.0204,
+   "CI excludes 0": "No"
+  },
+  "X₂ → M₁ → M₂ → Y (a₁₂·d₂₁·b₂)": {
+   "Estimate": -0.0016,
+   "CI low": -0.0649,
+   "CI high": 0.036,
+   "CI excludes 0": "No"
+  },
+  "IE₁ livelihood pathway": {
+   "Estimate": 0.0046,
+   "CI low": -0.023,
+   "CI high": 0.0787,
+   "CI excludes 0": "No"
+  },
+  "IE₂ capacity pathway": {
+   "Estimate": -0.0458,
+   "CI low": -0.2022,
+   "CI high": 0.0204,
+   "CI excludes 0": "No"
+  },
+  "Contrast IE₁ − IE₂": {
+   "Estimate": 0.0504,
+   "CI low": -0.0309,
+   "CI high": 0.2034,
+   "CI excludes 0": "No"
+  },
+  "X₁ total indirect association": {
+   "Estimate": 0.0265,
+   "CI low": -0.0342,
+   "CI high": 0.1206,
+   "CI excludes 0": "No"
+  },
+  "X₁ direct association (c′₁)": {
+   "Estimate": 0.0406,
+   "CI low": -0.1459,
+   "CI high": 0.2415,
+   "CI excludes 0": "No"
+  },
+  "X₁ total association": {
+   "Estimate": 0.0671,
+   "CI low": -0.1149,
+   "CI high": 0.2408,
+   "CI excludes 0": "No"
+  },
+  "X₂ total indirect association": {
+   "Estimate": -0.0666,
+   "CI low": -0.2645,
+   "CI high": 0.0817,
+   "CI excludes 0": "No"
+  },
+  "X₂ direct association (c′₂)": {
+   "Estimate": -0.5058,
+   "CI low": -0.7616,
+   "CI high": -0.1832,
+   "CI excludes 0": "Yes"
+  },
+  "X₂ total association": {
+   "Estimate": -0.5724,
+   "CI low": -0.7865,
+   "CI high": -0.3181,
+   "CI excludes 0": "Yes"
+  },
+  "path a11": {
+   "Estimate": -0.105,
+   "CI low": -0.378,
+   "CI high": 0.15,
+   "CI excludes 0": "No"
+  },
+  "path a12": {
+   "Estimate": 0.496,
+   "CI low": 0.1853,
+   "CI high": 0.9243,
+   "CI excludes 0": "Yes"
+  },
+  "path a21": {
+   "Estimate": 0.1066,
+   "CI low": -0.1071,
+   "CI high": 0.3377,
+   "CI excludes 0": "No"
+  },
+  "path a22": {
+   "Estimate": -0.2224,
+   "CI low": -0.5723,
+   "CI high": 0.166,
+   "CI excludes 0": "No"
+  },
+  "path d21": {
+   "Estimate": -0.0192,
+   "CI low": -0.317,
+   "CI high": 0.3718,
+   "CI excludes 0": "No"
+  },
+  "path b1": {
+   "Estimate": -0.0391,
+   "CI low": -0.2747,
+   "CI high": 0.2386,
+   "CI excludes 0": "No"
+  },
+  "path b2": {
+   "Estimate": 0.2053,
+   "CI low": -0.072,
+   "CI high": 0.4758,
+   "CI excludes 0": "No"
+  },
+  "path c1": {
+   "Estimate": 0.0406,
+   "CI low": -0.1459,
+   "CI high": 0.2415,
+   "CI excludes 0": "No"
+  },
+  "path c2": {
+   "Estimate": -0.5058,
+   "CI low": -0.7616,
+   "CI high": -0.1832,
+   "CI excludes 0": "Yes"
+  }
+ },
+ "expo": [
+  {
+   "Cultural construct": "C-A Restrictive gender norms",
+   "code": "C_A",
+   "β on X₂": 0.2993,
+   "s.e.": 0.1443,
+   "p": 0.0381
+  },
+  {
+   "Cultural construct": "C-B Social cohesion & trust",
+   "code": "C_B",
+   "β on X₂": -0.3831,
+   "s.e.": 0.1056,
+   "p": 0.0003
+  },
+  {
+   "Cultural construct": "C-C Health-cultural orientation",
+   "code": "C_C",
+   "β on X₂": 0.0006,
+   "s.e.": 0.1332,
+   "p": 0.9967
+  },
+  {
+   "Cultural construct": "C-D Cultural-ecological practice",
+   "code": "C_D",
+   "β on X₂": 0.3139,
+   "s.e.": 0.0927,
+   "p": 0.0007
+  }
+ ],
+ "sens": [
+  {
+   "Mediator": "M₁ poverty",
+   "ρ* at which the indirect effect falls to zero": -0.0573
+  },
+  {
+   "Mediator": "M₂ health-system capacity",
+   "ρ* at which the indirect effect falls to zero": 0.2497
+  }
+ ],
+ "hbm": [
+  {
+   "Outcome": "DTP3 coverage (%)",
+   "Type": "Uptake",
+   "n": 48,
+   "C-C β": 0.4279,
+   "C-C p": 0.0564,
+   "C-A β": 0.0887,
+   "C-A p": 0.762,
+   "X₂ β": -0.0745,
+   "X₂ p": 0.7687,
+   "X₂×C-C β": -0.0064,
+   "X₂×C-C p": 0.9685,
+   "Adj. R²": 0.278,
+   "C-C se": 0.2243,
+   "C-A se": 0.2929
+  },
+  {
+   "Outcome": "Skilled birth attendance (%)",
+   "Type": "Uptake",
+   "n": 48,
+   "C-C β": -0.0305,
+   "C-C p": 0.8862,
+   "C-A β": -0.0699,
+   "C-A p": 0.7899,
+   "X₂ β": -0.2761,
+   "X₂ p": 0.2213,
+   "X₂×C-C β": 0.1136,
+   "X₂×C-C p": 0.428,
+   "Adj. R²": 0.4575,
+   "C-C se": 0.2129,
+   "C-A se": 0.2625
+  },
+  {
+   "Outcome": "FP demand satisfied, modern (%)",
+   "Type": "Uptake",
+   "n": 47,
+   "C-C β": 0.1573,
+   "C-C p": 0.4078,
+   "C-A β": -0.474,
+   "C-A p": 0.0397,
+   "X₂ β": 0.1236,
+   "X₂ p": 0.571,
+   "X₂×C-C β": 0.1327,
+   "X₂×C-C p": 0.4524,
+   "Adj. R²": 0.468,
+   "C-C se": 0.19,
+   "C-A se": 0.2304
+  },
+  {
+   "Outcome": "ln maternal mortality ratio (reversed)",
+   "Type": "Mortality",
+   "n": 48,
+   "C-C β": 0.1781,
+   "C-C p": 0.2015,
+   "C-A β": -0.3522,
+   "C-A p": 0.2074,
+   "X₂ β": -0.3896,
+   "X₂ p": 0.0349,
+   "X₂×C-C β": -0.248,
+   "X₂×C-C p": 0.2182,
+   "Adj. R²": 0.5614,
+   "C-C se": 0.1395,
+   "C-A se": 0.279
+  },
+  {
+   "Outcome": "ln under-5 mortality (reversed)",
+   "Type": "Mortality",
+   "n": 48,
+   "C-C β": 0.1133,
+   "C-C p": 0.4762,
+   "C-A β": -0.1583,
+   "C-A p": 0.4914,
+   "X₂ β": -0.5855,
+   "X₂ p": 0.0012,
+   "X₂×C-C β": -0.0562,
+   "X₂×C-C p": 0.522,
+   "Adj. R²": 0.6391,
+   "C-C se": 0.159,
+   "C-A se": 0.2301
+  }
+ ],
+ "dimres": {
+  "Maternal health": {
+   "const": {
+    "beta": 0.0,
+    "se": 0.0907,
+    "p": 1.0
+   },
+   "M1": {
+    "beta": -0.0296,
+    "se": 0.1465,
+    "p": 0.8399
+   },
+   "X2": {
+    "beta": -0.3701,
+    "se": 0.1631,
+    "p": 0.0232
+   },
+   "X1": {
+    "beta": -0.1638,
+    "se": 0.1073,
+    "p": 0.1269
+   },
+   "lnHEPC": {
+    "beta": 0.0238,
+    "se": 0.1993,
+    "p": 0.905
+   },
+   "URBAN": {
+    "beta": -0.1704,
+    "se": 0.1234,
+    "p": 0.1671
+   },
+   "lnGDP": {
+    "beta": -0.288,
+    "se": 0.2037,
+    "p": 0.1574
+   },
+   "GOV": {
+    "beta": 0.513,
+    "se": 0.1298,
+    "p": 0.0001
+   },
+   "FSCH": {
+    "beta": 0.2494,
+    "se": 0.1725,
+    "p": 0.1482
+   }
+  },
+  "Child health": {
+   "const": {
+    "beta": -0.0,
+    "se": 0.1002,
+    "p": 1.0
+   },
+   "M1": {
+    "beta": -0.2013,
+    "se": 0.1776,
+    "p": 0.257
+   },
+   "X2": {
+    "beta": -0.3975,
+    "se": 0.2026,
+    "p": 0.0497
+   },
+   "X1": {
+    "beta": 0.0178,
+    "se": 0.1336,
+    "p": 0.8943
+   },
+   "lnHEPC": {
+    "beta": -0.0402,
+    "se": 0.181,
+    "p": 0.8241
+   },
+   "URBAN": {
+    "beta": -0.0168,
+    "se": 0.1188,
+    "p": 0.8877
+   },
+   "lnGDP": {
+    "beta": -0.2664,
+    "se": 0.3554,
+    "p": 0.4536
+   },
+   "GOV": {
+    "beta": 0.488,
+    "se": 0.1239,
+    "p": 0.0001
+   },
+   "FSCH": {
+    "beta": 0.175,
+    "se": 0.1997,
+    "p": 0.381
+   }
+  },
+  "Communicable disease": {
+   "const": {
+    "beta": -0.0,
+    "se": 0.0929,
+    "p": 1.0
+   },
+   "M1": {
+    "beta": -0.6339,
+    "se": 0.1666,
+    "p": 0.0001
+   },
+   "X2": {
+    "beta": -0.553,
+    "se": 0.2527,
+    "p": 0.0286
+   },
+   "X1": {
+    "beta": 0.2406,
+    "se": 0.1064,
+    "p": 0.0238
+   },
+   "lnHEPC": {
+    "beta": 0.0764,
+    "se": 0.1683,
+    "p": 0.65
+   },
+   "URBAN": {
+    "beta": -0.474,
+    "se": 0.1402,
+    "p": 0.0007
+   },
+   "lnGDP": {
+    "beta": -0.3268,
+    "se": 0.2572,
+    "p": 0.2039
+   },
+   "GOV": {
+    "beta": 0.0634,
+    "se": 0.114,
+    "p": 0.5781
+   },
+   "FSCH": {
+    "beta": 0.19,
+    "se": 0.1993,
+    "p": 0.3405
+   }
+  },
+  "UHC": {
+   "const": {
+    "beta": 0.0,
+    "se": 0.0867,
+    "p": 1.0
+   },
+   "M1": {
+    "beta": 0.5726,
+    "se": 0.1223,
+    "p": 0.0
+   },
+   "X2": {
+    "beta": -0.6752,
+    "se": 0.154,
+    "p": 0.0
+   },
+   "X1": {
+    "beta": 0.0743,
+    "se": 0.1075,
+    "p": 0.4897
+   },
+   "lnHEPC": {
+    "beta": -0.0692,
+    "se": 0.1736,
+    "p": 0.6903
+   },
+   "URBAN": {
+    "beta": -0.0291,
+    "se": 0.1329,
+    "p": 0.8266
+   },
+   "lnGDP": {
+    "beta": -0.1059,
+    "se": 0.232,
+    "p": 0.648
+   },
+   "GOV": {
+    "beta": 0.3338,
+    "se": 0.1331,
+    "p": 0.0122
+   },
+   "FSCH": {
+    "beta": 0.332,
+    "se": 0.1353,
+    "p": 0.0142
+   }
+  }
+ }
+}

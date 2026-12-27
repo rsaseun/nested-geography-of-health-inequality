@@ -1,0 +1,30 @@
+﻿Construct,Indicator,Orientation,PC1 loading,Variance explained
+X₂ Environmental deprivation,Without basic drinking water (%),+,0.551,61.7%
+X₂ Environmental deprivation,Without safely managed sanitation (%),+,0.581,61.7%
+X₂ Environmental deprivation,Polluting cooking fuels (%),+,0.573,61.7%
+X₂ Environmental deprivation,Ambient PM2.5 (µg/m³),+,0.175,61.7%
+X₂ extended with tree-cover loss (robustness),Without basic drinking water (%),+,0.552,49.4%
+X₂ extended with tree-cover loss (robustness),Without safely managed sanitation (%),+,0.579,49.4%
+X₂ extended with tree-cover loss (robustness),Polluting cooking fuels (%),+,0.570,49.4%
+X₂ extended with tree-cover loss (robustness),Ambient PM2.5 (µg/m³),+,0.180,49.4%
+X₂ extended with tree-cover loss (robustness),Tree-cover loss 2000–2025 (%),+,−0.054,49.4%
+X₂ with unsafe-WASH deaths (robustness),Polluting cooking fuels (%),+,0.676,57.3%
+X₂ with unsafe-WASH deaths (robustness),Ambient PM2.5 (µg/m³),+,0.271,57.3%
+X₂ with unsafe-WASH deaths (robustness),"ln unsafe-WASH deaths per 100,000",+,0.685,57.3%
+C-A Restrictive gender norms,SIGI 2023,+,0.403,78.4%
+C-A Restrictive gender norms,"Child marriage (SDG 5.3.1, %)",+,0.484,78.4%
+C-A Restrictive gender norms,Women participating in own health-care decisions (%),reversed,0.550,78.4%
+C-A Restrictive gender norms,"Women's informed reproductive decisions (SDG 5.6.1, %)",reversed,0.548,78.4%
+Z Governance,Government effectiveness,+,0.601,81.7%
+Z Governance,Political stability,+,0.545,81.7%
+Z Governance,Control of corruption,+,0.584,81.7%
+C-B Social cohesion & trust,Interpersonal and institutional trust,+,0.141,47.0%
+C-B Social cohesion & trust,Politically excluded population share,reversed,0.665,47.0%
+C-B Social cohesion & trust,Exclusion by social group (V-Dem),reversed,0.577,47.0%
+C-B Social cohesion & trust,Ethnic fractionalisation,reversed,0.452,47.0%
+C-C Health-cultural orientation,Vaccine confidence,+,0.707,96.6%
+C-C Health-cultural orientation,"Trust in doctors, nurses and scientists",+,0.707,96.6%
+C-D Cultural-ecological practice,Kinship intensity / ancestral traits,+,0.707,87.3%
+C-D Cultural-ecological practice,Households where women or girls collect water (%),+,0.707,87.3%
+X₁ Observed climate hazard (robustness),Recent annual temperature anomaly (°C),+,0.707,62.4%
+X₁ Observed climate hazard (robustness),Drought severity (−SPEI),reversed,0.707,62.4%
